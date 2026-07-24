@@ -1,0 +1,261 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum MembershipRole {
+  OWNER
+  ADMIN
+  VIEWER
+}
+
+enum ReviewSource {
+  GOOGLE
+  TRIPADVISOR
+  MANUAL
+}
+
+enum ReviewLanguage {
+  IT
+  ES
+  EN
+  OTHER
+}
+
+enum ServiceType {
+  BREAKFAST
+  LUNCH
+  APERITIVO
+  TAKEAWAY
+  OTHER
+}
+
+enum ImportStatus {
+  PENDING
+  PROCESSING
+  COMPLETED
+  COMPLETED_WITH_ERRORS
+  FAILED
+}
+
+enum AnalysisStatus {
+  PENDING
+  PROCESSING
+  COMPLETED
+  FAILED
+}
+
+enum Sentiment {
+  POSITIVE
+  NEUTRAL
+  NEGATIVE
+  MIXED
+}
+
+enum Urgency {
+  LOW
+  MEDIUM
+  HIGH
+}
+
+enum InsightType {
+  TREND
+  EMERGING_ISSUE
+  PRAISE
+  ALERT
+  OPPORTUNITY
+}
+
+enum InsightStatus {
+  DRAFT
+  PUBLISHED
+  DISMISSED
+}
+
+model Organization {
+  id           String          @id @default(cuid())
+  name         String
+  slug         String          @unique
+  timezone     String          @default("Europe/Rome")
+  createdAt    DateTime        @default(now())
+  updatedAt    DateTime        @updatedAt
+  memberships  Membership[]
+  imports      ImportBatch[]
+  reviews      Review[]
+  topics       Topic[]
+  insights     Insight[]
+}
+
+model User {
+  id          String       @id @default(cuid())
+  email       String       @unique
+  name        String?
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+  memberships Membership[]
+}
+
+model Membership {
+  id             String         @id @default(cuid())
+  role           MembershipRole @default(VIEWER)
+  userId         String
+  organizationId String
+  user           User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  organization   Organization   @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  createdAt      DateTime       @default(now())
+
+  @@unique([userId, organizationId])
+  @@index([organizationId])
+}
+
+model ImportBatch {
+  id             String       @id @default(cuid())
+  organizationId String
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  fileName       String
+  status         ImportStatus @default(PENDING)
+  totalRows      Int          @default(0)
+  processedRows  Int          @default(0)
+  validRows      Int          @default(0)
+  invalidRows    Int          @default(0)
+  duplicateRows  Int          @default(0)
+  errorSummary   Json?
+  createdAt      DateTime     @default(now())
+  startedAt      DateTime?
+  completedAt    DateTime?
+  reviews        Review[]
+
+  @@index([organizationId, createdAt])
+}
+
+model Review {
+  id                 String          @id @default(cuid())
+  organizationId     String
+  organization       Organization    @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  importBatchId      String?
+  importBatch        ImportBatch?    @relation(fields: [importBatchId], references: [id], onDelete: SetNull)
+  externalId         String?
+  source             ReviewSource
+  rating             Int
+  comment            String          @db.Text
+  language           ReviewLanguage  @default(OTHER)
+  serviceType        ServiceType     @default(OTHER)
+  publishedAt        DateTime
+  authorName         String?
+  ownerResponse      String?         @db.Text
+  respondedAt        DateTime?
+  contentFingerprint String?
+  createdAt          DateTime        @default(now())
+  updatedAt          DateTime        @updatedAt
+  analyses           ReviewAnalysis[]
+  insightEvidence    InsightEvidence[]
+
+  @@unique([organizationId, source, externalId])
+  @@index([organizationId, publishedAt])
+  @@index([organizationId, source])
+  @@index([importBatchId])
+  @@index([contentFingerprint])
+}
+
+model ReviewAnalysis {
+  id                String          @id @default(cuid())
+  reviewId          String
+  review            Review          @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+  status            AnalysisStatus  @default(PENDING)
+  provider          String?
+  model             String?
+  promptVersion     String?
+  sentiment         Sentiment?
+  sentimentScore    Float?
+  urgency           Urgency?
+  summary           String?         @db.Text
+  suggestedAction   String?         @db.Text
+  suggestedResponse String?         @db.Text
+  products          String[]
+  processingMs      Int?
+  errorMessage      String?         @db.Text
+  createdAt         DateTime        @default(now())
+  completedAt       DateTime?
+  topics            ReviewTopic[]
+
+  @@index([reviewId, createdAt])
+  @@index([status])
+  @@index([sentiment])
+  @@index([urgency])
+}
+
+model Topic {
+  id             String        @id @default(cuid())
+  organizationId String
+  organization   Organization  @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  code           String
+  label          String
+  description    String?
+  isActive       Boolean       @default(true)
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+  reviewTopics   ReviewTopic[]
+  insights       Insight[]
+
+  @@unique([organizationId, code])
+  @@index([organizationId, isActive])
+}
+
+model ReviewTopic {
+  id               String         @id @default(cuid())
+  reviewAnalysisId String
+  reviewAnalysis   ReviewAnalysis @relation(fields: [reviewAnalysisId], references: [id], onDelete: Cascade)
+  topicId          String
+  topic            Topic          @relation(fields: [topicId], references: [id], onDelete: Restrict)
+  sentiment        Sentiment?
+  confidence       Float?
+  evidenceText     String?        @db.Text
+  createdAt        DateTime       @default(now())
+
+  @@unique([reviewAnalysisId, topicId])
+  @@index([topicId])
+}
+
+model Insight {
+  id              String          @id @default(cuid())
+  organizationId  String
+  organization    Organization    @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  primaryTopicId  String?
+  primaryTopic    Topic?          @relation(fields: [primaryTopicId], references: [id], onDelete: SetNull)
+  type            InsightType
+  status          InsightStatus   @default(DRAFT)
+  title           String
+  summary         String          @db.Text
+  recommendation  String?         @db.Text
+  metricSnapshot  Json?
+  periodStart     DateTime
+  periodEnd       DateTime
+  comparisonStart DateTime?
+  comparisonEnd   DateTime?
+  confidence      Float?
+  createdAt       DateTime        @default(now())
+  updatedAt       DateTime        @updatedAt
+  evidence        InsightEvidence[]
+
+  @@index([organizationId, periodStart, periodEnd])
+  @@index([organizationId, status])
+  @@index([primaryTopicId])
+}
+
+model InsightEvidence {
+  id           String   @id @default(cuid())
+  insightId    String
+  insight      Insight  @relation(fields: [insightId], references: [id], onDelete: Cascade)
+  reviewId     String
+  review       Review   @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+  evidenceText String?  @db.Text
+  relevance    Float?
+  createdAt    DateTime @default(now())
+
+  @@unique([insightId, reviewId])
+  @@index([reviewId])
+}

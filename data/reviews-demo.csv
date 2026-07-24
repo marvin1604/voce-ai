@@ -1,0 +1,101 @@
+id,source,rating,comment,language,published_at,period,service_type
+REV-001,google,4,Colazione molto buona: ho apprezzato soprattutto il croissant alla crema e il personale sorridente. Tornerò sicuramente.,it,2026-03-03,2026-03,breakfast
+REV-002,google,5,Mi ha colpito soprattutto il croissant alla crema; qualità eccellente e ambiente curato.,it,2026-03-04,2026-03,breakfast
+REV-003,google,5,I really enjoyed the chocolate cake. Friendly staff and a very pleasant atmosphere.,en,2026-03-05,2026-03,lunch
+REV-004,google,4,"Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio la brioche al pistacchio.",it,2026-03-06,2026-03,lunch
+REV-005,tripadvisor,5,"Tutto molto buono, in particolare la torta al cioccolato. Prezzi corretti per la qualità.",it,2026-03-07,2026-03,aperitivo
+REV-006,google,4,"Ho trovato il cappuccino di ottima qualità. Presentazione curata, servizio gentile e locale piacevole.",it,2026-03-08,2026-03,takeaway
+REV-007,tripadvisor,4,Mi ha colpito soprattutto i pasticcini; qualità eccellente e ambiente curato.,it,2026-03-09,2026-03,breakfast
+REV-008,google,4,Mi ha colpito soprattutto i pasticcini; qualità eccellente e ambiente curato. Siamo passati verso le 08:54.,it,2026-03-10,2026-03,breakfast
+REV-009,tripadvisor,3,"Buon pranzo, anche se il piatto è arrivato poco caldo.",it,2026-03-11,2026-03,lunch
+REV-010,google,4,"Muy buen desayuno, especialmente el café. Volvería sin dudarlo.",es,2026-03-12,2026-03,lunch
+REV-011,google,4,"Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio il cappuccino.",it,2026-03-13,2026-03,aperitivo
+REV-012,tripadvisor,2,Mi hanno portato un prodotto diverso da quello ordinato e la correzione ha richiesto molto tempo.,it,2026-03-14,2026-03,takeaway
+REV-013,google,5,"Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio la brioche al pistacchio. Siamo passati verso le 08:39.",it,2026-03-15,2026-03,breakfast
+REV-014,google,5,"Ho trovato i pasticcini di ottima qualità. Presentazione curata, servizio gentile e locale piacevole.",it,2026-03-16,2026-03,breakfast
+REV-015,google,5,"Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio il croissant alla crema.",it,2026-03-17,2026-03,lunch
+REV-016,google,5,I really enjoyed the coffee. Friendly staff and a very pleasant atmosphere.,en,2026-03-18,2026-03,lunch
+REV-017,google,5,Mi ha colpito soprattutto i pasticcini; qualità eccellente e ambiente curato. Siamo passati verso le 18:17.,it,2026-03-19,2026-03,aperitivo
+REV-018,google,5,"Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio il caffè.",it,2026-03-20,2026-03,takeaway
+REV-019,google,5,"Tutto molto buono, in particolare il cappuccino. Prezzi corretti per la qualità.",it,2026-03-21,2026-03,breakfast
+REV-020,google,5,Probé el capuchino y me encantó. El personal fue amable y el local agradable.,es,2026-03-22,2026-03,breakfast
+REV-021,google,3,"Buon pranzo, anche se il piatto è arrivato poco caldo. Siamo passati verso le 12:45.",it,2026-03-23,2026-03,lunch
+REV-022,google,3,"Ho apprezzato il cappuccino, ma il servizio è stato un po' lento.",it,2026-03-24,2026-03,lunch
+REV-023,google,5,Colazione molto buona: ho apprezzato soprattutto il caffè e il personale sorridente. Tornerò sicuramente.,it,2026-04-02,2026-04,aperitivo
+REV-024,google,4,"Tutto molto buono, in particolare il croissant alla crema. Prezzi corretti per la qualità.",it,2026-04-03,2026-04,takeaway
+REV-025,google,3,"Buon pranzo, anche se il piatto è arrivato poco caldo. Siamo passati verso le 08:23.",it,2026-04-04,2026-04,breakfast
+REV-026,google,2,Il mio ordine era incompleto e abbiamo dovuto chiedere due volte ciò che mancava.,it,2026-04-05,2026-04,breakfast
+REV-027,tripadvisor,5,Colazione molto buona: ho apprezzato soprattutto la brioche al pistacchio e il personale sorridente. Tornerò sicuramente.,it,2026-04-06,2026-04,lunch
+REV-028,google,5,"Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio il cappuccino. Siamo passati verso le 12:44.",it,2026-04-07,2026-04,lunch
+REV-029,tripadvisor,4,Colazione molto buona: ho apprezzato soprattutto il cappuccino e il personale sorridente. Tornerò sicuramente.,it,2026-04-08,2026-04,aperitivo
+REV-030,tripadvisor,5,"Ho trovato il caffè di ottima qualità. Presentazione curata, servizio gentile e locale piacevole.",it,2026-04-09,2026-04,takeaway
+REV-031,google,4,Colazione molto buona: ho apprezzato soprattutto la brioche al pistacchio e il personale sorridente. Tornerò sicuramente. Siamo passati verso le 08:15.,it,2026-04-10,2026-04,breakfast
+REV-032,google,5,"Tutto molto buono, in particolare il cappuccino. Prezzi corretti per la qualità. Siamo passati verso le 08:22.",it,2026-04-11,2026-04,breakfast
+REV-033,google,5,"Ho trovato i pasticcini di ottima qualità. Presentazione curata, servizio gentile e locale piacevole. Siamo passati verso le 12:29.",it,2026-04-12,2026-04,lunch
+REV-034,google,4,I really enjoyed the pistachio brioche. Friendly staff and a very pleasant atmosphere.,en,2026-04-13,2026-04,lunch
+REV-035,google,3,"Prodotti di qualità e locale carino, però i prezzi mi sono sembrati leggermente alti.",it,2026-04-14,2026-04,aperitivo
+REV-036,google,4,"Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio la brioche al pistacchio. Siamo passati verso le 19:50.",it,2026-04-15,2026-04,takeaway
+REV-037,google,5,"Tutto molto buono, in particolare la brioche al pistacchio. Prezzi corretti per la qualità.",it,2026-04-16,2026-04,breakfast
+REV-038,tripadvisor,3,"Me gustó la tarta de chocolate, aunque el servicio fue un poco lento.",es,2026-04-17,2026-04,breakfast
+REV-039,google,4,"Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio il caffè. Siamo passati verso le 12:21.",it,2026-04-18,2026-04,lunch
+REV-040,google,5,"Tutto molto buono, in particolare il caffè. Prezzi corretti per la qualità.",it,2026-04-19,2026-04,lunch
+REV-041,tripadvisor,5,Mi ha colpito soprattutto la torta al cioccolato; qualità eccellente e ambiente curato.,it,2026-04-20,2026-04,aperitivo
+REV-042,google,5,"Great breakfast, especially the cappuccino. Clean place and attentive service.",en,2026-04-21,2026-04,takeaway
+REV-043,tripadvisor,1,El pedido llegó incompleto y tardaron demasiado en corregirlo.,es,2026-04-22,2026-04,breakfast
+REV-044,google,5,"Ho trovato la brioche al pistacchio di ottima qualità. Presentazione curata, servizio gentile e locale piacevole.",it,2026-04-23,2026-04,breakfast
+REV-045,google,2,El pedido llegó incompleto y tardaron demasiado en corregirlo. Fuimos aproximadamente a las 12:13.,es,2026-04-24,2026-04,lunch
+REV-046,google,4,"Great breakfast, especially the custard croissant. Clean place and attentive service.",en,2026-04-25,2026-04,lunch
+REV-047,tripadvisor,4,"Tutto molto buono, in particolare i pasticcini. Prezzi corretti per la qualità.",it,2026-05-02,2026-05,aperitivo
+REV-048,tripadvisor,5,"Tutto molto buono, in particolare il cappuccino. Prezzi corretti per la qualità. Siamo passati verso le 19:34.",it,2026-05-03,2026-05,takeaway
+REV-049,google,3,"Nice atmosphere and good quality, but the prices felt a little high.",en,2026-05-04,2026-05,breakfast
+REV-050,google,1,Abbiamo aspettato 44 minuti per il pranzo e il piatto è arrivato quasi freddo.,it,2026-05-05,2026-05,breakfast
+REV-051,google,4,Probé los pastelitos y me encantó. El personal fue amable y el local agradable.,es,2026-05-06,2026-05,lunch
+REV-052,google,4,"Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio i pasticcini.",it,2026-05-07,2026-05,lunch
+REV-053,google,4,"Tutto molto buono, in particolare la torta al cioccolato. Prezzi corretti per la qualità. Siamo passati verso le 18:19.",it,2026-05-08,2026-05,aperitivo
+REV-054,google,4,Mi ha colpito soprattutto la brioche al pistacchio; qualità eccellente e ambiente curato.,it,2026-05-09,2026-05,takeaway
+REV-055,google,5,"Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio i pasticcini. Siamo passati verso le 08:33.",it,2026-05-10,2026-05,breakfast
+REV-056,google,5,"Tutto molto buono, in particolare il cappuccino. Prezzi corretti per la qualità. Siamo passati verso le 08:40.",it,2026-05-11,2026-05,breakfast
+REV-057,google,5,"Great breakfast, especially the coffee. Clean place and attentive service.",en,2026-05-12,2026-05,lunch
+REV-058,tripadvisor,5,Colazione molto buona: ho apprezzato soprattutto il cappuccino e il personale sorridente. Tornerò sicuramente. Siamo passati verso le 12:54.,it,2026-05-13,2026-05,lunch
+REV-059,google,4,"Ho trovato la brioche al pistacchio di ottima qualità. Presentazione curata, servizio gentile e locale piacevole. Siamo passati verso le 18:11.",it,2026-05-14,2026-05,aperitivo
+REV-060,google,2,Il servizio è stato troppo lento: 49 minuti prima di ricevere l'ordine.,it,2026-05-15,2026-05,takeaway
+REV-061,tripadvisor,3,"Personale gentile, ma al momento di pagare abbiamo aspettato più del previsto.",it,2026-05-16,2026-05,breakfast
+REV-062,google,3,"Personale gentile, ma al momento di pagare abbiamo aspettato più del previsto. Siamo passati verso le 08:32.",it,2026-05-17,2026-05,breakfast
+REV-063,tripadvisor,5,"Ho trovato il caffè di ottima qualità. Presentazione curata, servizio gentile e locale piacevole. Siamo passati verso le 12:39.",it,2026-05-18,2026-05,lunch
+REV-064,google,5,"Muy buen desayuno, especialmente el capuchino. Volvería sin dudarlo.",es,2026-05-19,2026-05,lunch
+REV-065,google,5,Colazione molto buona: ho apprezzato soprattutto il cappuccino e il personale sorridente. Tornerò sicuramente. Siamo passati verso le 18:53.,it,2026-05-20,2026-05,aperitivo
+REV-066,tripadvisor,2,Personale poco organizzato nell'ora di punta; lunga attesa anche per pagare.,it,2026-05-21,2026-05,takeaway
+REV-067,google,5,Mi ha colpito soprattutto la torta al cioccolato; qualità eccellente e ambiente curato. Siamo passati verso le 08:17.,it,2026-05-22,2026-05,breakfast
+REV-068,google,5,"Tutto molto buono, in particolare il croissant alla crema. Prezzi corretti per la qualità. Siamo passati verso le 08:24.",it,2026-05-23,2026-05,breakfast
+REV-069,google,4,"Tutto molto buono, in particolare il croissant alla crema. Prezzi corretti per la qualità. Siamo passati verso le 12:31.",it,2026-05-24,2026-05,lunch
+REV-070,tripadvisor,2,La qualità del pranzo non era quella che mi aspettavo e il prezzo era alto.,it,2026-05-25,2026-05,lunch
+REV-071,google,5,"Ho trovato il cappuccino di ottima qualità. Presentazione curata, servizio gentile e locale piacevole. Siamo passati verso le 18:45.",it,2026-05-26,2026-05,aperitivo
+REV-072,google,3,"Buon pranzo, anche se il piatto è arrivato poco caldo. Siamo passati verso le 19:52.",it,2026-06-01,2026-06,takeaway
+REV-073,google,5,"Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio la brioche al pistacchio. Siamo passati verso le 08:09.",it,2026-06-02,2026-06,breakfast
+REV-074,google,1,Dopo aver mangiato un dolce ho avuto una possibile reazione allergica. Non erano chiare le informazioni sugli ingredienti.,it,2026-06-03,2026-06,lunch
+REV-075,tripadvisor,5,"Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio la torta al cioccolato.",it,2026-06-04,2026-06,lunch
+REV-076,google,4,Mi ha colpito soprattutto il caffè; qualità eccellente e ambiente curato.,it,2026-06-05,2026-06,lunch
+REV-077,google,1,Il prodotto aveva un odore insolito e sembrava non essere fresco. Ho preferito non finirlo.,it,2026-06-06,2026-06,lunch
+REV-078,tripadvisor,5,Mi ha colpito soprattutto la torta al cioccolato; qualità eccellente e ambiente curato. Siamo passati verso le 19:44.,it,2026-06-07,2026-06,takeaway
+REV-079,tripadvisor,5,"Ho trovato il caffè di ottima qualità. Presentazione curata, servizio gentile e locale piacevole. Siamo passati verso le 08:51.",it,2026-06-08,2026-06,breakfast
+REV-080,tripadvisor,5,Mi ha colpito soprattutto la brioche al pistacchio; qualità eccellente e ambiente curato. Siamo passati verso le 08:08.,it,2026-06-09,2026-06,breakfast
+REV-081,google,4,"Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio la brioche al pistacchio. Siamo passati verso le 12:15.",it,2026-06-10,2026-06,lunch
+REV-082,google,2,Mi hanno portato un prodotto diverso da quello ordinato e la correzione ha richiesto molto tempo. Siamo passati verso le 12:22.,it,2026-06-11,2026-06,lunch
+REV-083,google,4,Mi ha colpito soprattutto il croissant alla crema; qualità eccellente e ambiente curato. Siamo passati verso le 18:29.,it,2026-06-12,2026-06,aperitivo
+REV-084,google,2,Abbiamo aspettato 36 minuti per il pranzo e il piatto è arrivato quasi freddo.,it,2026-06-13,2026-06,lunch
+REV-085,tripadvisor,1,Abbiamo aspettato 36 minuti per il pranzo e il piatto è arrivato quasi freddo. Siamo passati verso le 12:43.,it,2026-06-14,2026-06,lunch
+REV-086,google,2,Personale poco organizzato nell'ora di punta; lunga attesa anche per pagare. Siamo passati verso le 12:50.,it,2026-06-15,2026-06,lunch
+REV-087,tripadvisor,4,"Tutto molto buono, in particolare la torta al cioccolato. Prezzi corretti per la qualità. Siamo passati verso le 12:07.",it,2026-06-16,2026-06,lunch
+REV-088,google,5,Colazione molto buona: ho apprezzato soprattutto il croissant alla crema e il personale sorridente. Tornerò sicuramente. Siamo passati verso le 12:14.,it,2026-06-17,2026-06,lunch
+REV-089,google,2,Abbiamo aspettato 31 minuti per il pranzo e il piatto è arrivato quasi freddo.,it,2026-06-18,2026-06,lunch
+REV-090,google,1,Mi hanno portato un prodotto diverso da quello ordinato e la correzione ha richiesto molto tempo. Siamo passati verso le 12:28.,it,2026-06-19,2026-06,lunch
+REV-091,google,1,Il servizio è stato troppo lento: 32 minuti prima di ricevere l'ordine.,it,2026-06-20,2026-06,lunch
+REV-092,google,5,"Ho trovato il caffè di ottima qualità. Presentazione curata, servizio gentile e locale piacevole. Siamo passati verso le 08:42.",it,2026-06-21,2026-06,breakfast
+REV-093,google,5,"Tutto molto buono, in particolare il cappuccino. Prezzi corretti per la qualità. Siamo passati verso le 12:49.",it,2026-06-22,2026-06,lunch
+REV-094,google,4,"Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio i pasticcini. Siamo passati verso le 12:06.",it,2026-06-23,2026-06,lunch
+REV-095,google,4,"Tutto molto buono, in particolare la brioche al pistacchio. Prezzi corretti per la qualità. Siamo passati verso le 18:13.",it,2026-06-24,2026-06,aperitivo
+REV-096,google,3,"Nice atmosphere and good quality, but the prices felt a little high. We visited at around 19:20.",en,2026-06-25,2026-06,takeaway
+REV-097,tripadvisor,3,"La il caffè mi è piaciuta, però c'erano pochi tavoli disponibili.",it,2026-06-26,2026-06,breakfast
+REV-098,google,5,Colazione molto buona: ho apprezzato soprattutto la torta al cioccolato e il personale sorridente. Tornerò sicuramente.,it,2026-06-27,2026-06,breakfast
+REV-099,google,5,Mi ha colpito soprattutto i pasticcini; qualità eccellente e ambiente curato. Siamo passati verso le 12:41.,it,2026-06-28,2026-06,lunch
+REV-100,tripadvisor,3,"Buon pranzo, anche se il piatto è arrivato poco caldo. Siamo passati verso le 12:48.",it,2026-06-29,2026-06,lunch

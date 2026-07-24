@@ -1,0 +1,28 @@
+@theme inline {
+  --font-sans: var(--font-inter);
+  --color-brand: var(--blue);
+  --color-brand-dark: var(--navy);
+  --color-app-background: var(--background);
+  --color-app-surface: var(--surface);
+  --color-app-text: var(--text);
+  --color-app-muted: var(--muted);
+  --color-app-border: var(--border);
+  --color-success: var(--green);
+  --color-warning: var(--amber);
+  --color-danger: var(--red);
+}
+
+:root {
+  --navy: #123b5d;
+  --navy-deep: #0b2c47;
+  --blue: #146cb4;
+  --blue-soft: #eaf3fb;
+  --surface: #ffffff;
+  --background: #f5f7fa;
+  --text: #17212b;
+  --muted: #667085;
+  --border: #e4eaf0;
+  --green: #30a46c;
+  --amber: #f5a524;
+  --red: #d64545;
+}

@@ -1,0 +1,1850 @@
+[
+  {
+    "id": "REV-001",
+    "source": "google",
+    "rating": 4,
+    "comment": "Colazione molto buona: ho apprezzato soprattutto il croissant alla crema e il personale sorridente. Tornerò sicuramente.",
+    "language": "it",
+    "published_at": "2026-03-03",
+    "period": "2026-03",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "croissant"
+    ]
+  },
+  {
+    "id": "REV-002",
+    "source": "google",
+    "rating": 5,
+    "comment": "Mi ha colpito soprattutto il croissant alla crema; qualità eccellente e ambiente curato.",
+    "language": "it",
+    "published_at": "2026-03-04",
+    "period": "2026-03",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "croissant"
+    ]
+  },
+  {
+    "id": "REV-003",
+    "source": "google",
+    "rating": 5,
+    "comment": "I really enjoyed the chocolate cake. Friendly staff and a very pleasant atmosphere.",
+    "language": "en",
+    "published_at": "2026-03-05",
+    "period": "2026-03",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "torta"
+    ]
+  },
+  {
+    "id": "REV-004",
+    "source": "google",
+    "rating": 4,
+    "comment": "Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio la brioche al pistacchio.",
+    "language": "it",
+    "published_at": "2026-03-06",
+    "period": "2026-03",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "brioche"
+    ]
+  },
+  {
+    "id": "REV-005",
+    "source": "tripadvisor",
+    "rating": 5,
+    "comment": "Tutto molto buono, in particolare la torta al cioccolato. Prezzi corretti per la qualità.",
+    "language": "it",
+    "published_at": "2026-03-07",
+    "period": "2026-03",
+    "service_type": "aperitivo",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "torta"
+    ]
+  },
+  {
+    "id": "REV-006",
+    "source": "google",
+    "rating": 4,
+    "comment": "Ho trovato il cappuccino di ottima qualità. Presentazione curata, servizio gentile e locale piacevole.",
+    "language": "it",
+    "published_at": "2026-03-08",
+    "period": "2026-03",
+    "service_type": "takeaway",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "cappuccino"
+    ]
+  },
+  {
+    "id": "REV-007",
+    "source": "tripadvisor",
+    "rating": 4,
+    "comment": "Mi ha colpito soprattutto i pasticcini; qualità eccellente e ambiente curato.",
+    "language": "it",
+    "published_at": "2026-03-09",
+    "period": "2026-03",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "pasticcini"
+    ]
+  },
+  {
+    "id": "REV-008",
+    "source": "google",
+    "rating": 4,
+    "comment": "Mi ha colpito soprattutto i pasticcini; qualità eccellente e ambiente curato. Siamo passati verso le 08:54.",
+    "language": "it",
+    "published_at": "2026-03-10",
+    "period": "2026-03",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "pasticcini"
+    ]
+  },
+  {
+    "id": "REV-009",
+    "source": "tripadvisor",
+    "rating": 3,
+    "comment": "Buon pranzo, anche se il piatto è arrivato poco caldo.",
+    "language": "it",
+    "published_at": "2026-03-11",
+    "period": "2026-03",
+    "service_type": "lunch",
+    "expected_sentiment": "neutral",
+    "expected_topics": [
+      "product_quality",
+      "waiting_time"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-010",
+    "source": "google",
+    "rating": 4,
+    "comment": "Muy buen desayuno, especialmente el café. Volvería sin dudarlo.",
+    "language": "es",
+    "published_at": "2026-03-12",
+    "period": "2026-03",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "caffe"
+    ]
+  },
+  {
+    "id": "REV-011",
+    "source": "google",
+    "rating": 4,
+    "comment": "Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio il cappuccino.",
+    "language": "it",
+    "published_at": "2026-03-13",
+    "period": "2026-03",
+    "service_type": "aperitivo",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "cappuccino"
+    ]
+  },
+  {
+    "id": "REV-012",
+    "source": "tripadvisor",
+    "rating": 2,
+    "comment": "Mi hanno portato un prodotto diverso da quello ordinato e la correzione ha richiesto molto tempo.",
+    "language": "it",
+    "published_at": "2026-03-14",
+    "period": "2026-03",
+    "service_type": "takeaway",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "waiting_time",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-013",
+    "source": "google",
+    "rating": 5,
+    "comment": "Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio la brioche al pistacchio. Siamo passati verso le 08:39.",
+    "language": "it",
+    "published_at": "2026-03-15",
+    "period": "2026-03",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "brioche"
+    ]
+  },
+  {
+    "id": "REV-014",
+    "source": "google",
+    "rating": 5,
+    "comment": "Ho trovato i pasticcini di ottima qualità. Presentazione curata, servizio gentile e locale piacevole.",
+    "language": "it",
+    "published_at": "2026-03-16",
+    "period": "2026-03",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "pasticcini"
+    ]
+  },
+  {
+    "id": "REV-015",
+    "source": "google",
+    "rating": 5,
+    "comment": "Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio il croissant alla crema.",
+    "language": "it",
+    "published_at": "2026-03-17",
+    "period": "2026-03",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "croissant"
+    ]
+  },
+  {
+    "id": "REV-016",
+    "source": "google",
+    "rating": 5,
+    "comment": "I really enjoyed the coffee. Friendly staff and a very pleasant atmosphere.",
+    "language": "en",
+    "published_at": "2026-03-18",
+    "period": "2026-03",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "caffe"
+    ]
+  },
+  {
+    "id": "REV-017",
+    "source": "google",
+    "rating": 5,
+    "comment": "Mi ha colpito soprattutto i pasticcini; qualità eccellente e ambiente curato. Siamo passati verso le 18:17.",
+    "language": "it",
+    "published_at": "2026-03-19",
+    "period": "2026-03",
+    "service_type": "aperitivo",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "pasticcini"
+    ]
+  },
+  {
+    "id": "REV-018",
+    "source": "google",
+    "rating": 5,
+    "comment": "Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio il caffè.",
+    "language": "it",
+    "published_at": "2026-03-20",
+    "period": "2026-03",
+    "service_type": "takeaway",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "caffe"
+    ]
+  },
+  {
+    "id": "REV-019",
+    "source": "google",
+    "rating": 5,
+    "comment": "Tutto molto buono, in particolare il cappuccino. Prezzi corretti per la qualità.",
+    "language": "it",
+    "published_at": "2026-03-21",
+    "period": "2026-03",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "cappuccino"
+    ]
+  },
+  {
+    "id": "REV-020",
+    "source": "google",
+    "rating": 5,
+    "comment": "Probé el capuchino y me encantó. El personal fue amable y el local agradable.",
+    "language": "es",
+    "published_at": "2026-03-22",
+    "period": "2026-03",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "cappuccino"
+    ]
+  },
+  {
+    "id": "REV-021",
+    "source": "google",
+    "rating": 3,
+    "comment": "Buon pranzo, anche se il piatto è arrivato poco caldo. Siamo passati verso le 12:45.",
+    "language": "it",
+    "published_at": "2026-03-23",
+    "period": "2026-03",
+    "service_type": "lunch",
+    "expected_sentiment": "neutral",
+    "expected_topics": [
+      "product_quality",
+      "waiting_time"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-022",
+    "source": "google",
+    "rating": 3,
+    "comment": "Ho apprezzato il cappuccino, ma il servizio è stato un po' lento.",
+    "language": "it",
+    "published_at": "2026-03-24",
+    "period": "2026-03",
+    "service_type": "lunch",
+    "expected_sentiment": "neutral",
+    "expected_topics": [
+      "product_quality",
+      "price"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "cappuccino"
+    ]
+  },
+  {
+    "id": "REV-023",
+    "source": "google",
+    "rating": 5,
+    "comment": "Colazione molto buona: ho apprezzato soprattutto il caffè e il personale sorridente. Tornerò sicuramente.",
+    "language": "it",
+    "published_at": "2026-04-02",
+    "period": "2026-04",
+    "service_type": "aperitivo",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "caffe"
+    ]
+  },
+  {
+    "id": "REV-024",
+    "source": "google",
+    "rating": 4,
+    "comment": "Tutto molto buono, in particolare il croissant alla crema. Prezzi corretti per la qualità.",
+    "language": "it",
+    "published_at": "2026-04-03",
+    "period": "2026-04",
+    "service_type": "takeaway",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "croissant"
+    ]
+  },
+  {
+    "id": "REV-025",
+    "source": "google",
+    "rating": 3,
+    "comment": "Buon pranzo, anche se il piatto è arrivato poco caldo. Siamo passati verso le 08:23.",
+    "language": "it",
+    "published_at": "2026-04-04",
+    "period": "2026-04",
+    "service_type": "breakfast",
+    "expected_sentiment": "neutral",
+    "expected_topics": [
+      "product_quality",
+      "waiting_time"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-026",
+    "source": "google",
+    "rating": 2,
+    "comment": "Il mio ordine era incompleto e abbiamo dovuto chiedere due volte ciò che mancava.",
+    "language": "it",
+    "published_at": "2026-04-05",
+    "period": "2026-04",
+    "service_type": "breakfast",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "order_error",
+      "waiting_time"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-027",
+    "source": "tripadvisor",
+    "rating": 5,
+    "comment": "Colazione molto buona: ho apprezzato soprattutto la brioche al pistacchio e il personale sorridente. Tornerò sicuramente.",
+    "language": "it",
+    "published_at": "2026-04-06",
+    "period": "2026-04",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "brioche"
+    ]
+  },
+  {
+    "id": "REV-028",
+    "source": "google",
+    "rating": 5,
+    "comment": "Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio il cappuccino. Siamo passati verso le 12:44.",
+    "language": "it",
+    "published_at": "2026-04-07",
+    "period": "2026-04",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "cappuccino"
+    ]
+  },
+  {
+    "id": "REV-029",
+    "source": "tripadvisor",
+    "rating": 4,
+    "comment": "Colazione molto buona: ho apprezzato soprattutto il cappuccino e il personale sorridente. Tornerò sicuramente.",
+    "language": "it",
+    "published_at": "2026-04-08",
+    "period": "2026-04",
+    "service_type": "aperitivo",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "cappuccino"
+    ]
+  },
+  {
+    "id": "REV-030",
+    "source": "tripadvisor",
+    "rating": 5,
+    "comment": "Ho trovato il caffè di ottima qualità. Presentazione curata, servizio gentile e locale piacevole.",
+    "language": "it",
+    "published_at": "2026-04-09",
+    "period": "2026-04",
+    "service_type": "takeaway",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "caffe"
+    ]
+  },
+  {
+    "id": "REV-031",
+    "source": "google",
+    "rating": 4,
+    "comment": "Colazione molto buona: ho apprezzato soprattutto la brioche al pistacchio e il personale sorridente. Tornerò sicuramente. Siamo passati verso le 08:15.",
+    "language": "it",
+    "published_at": "2026-04-10",
+    "period": "2026-04",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "brioche"
+    ]
+  },
+  {
+    "id": "REV-032",
+    "source": "google",
+    "rating": 5,
+    "comment": "Tutto molto buono, in particolare il cappuccino. Prezzi corretti per la qualità. Siamo passati verso le 08:22.",
+    "language": "it",
+    "published_at": "2026-04-11",
+    "period": "2026-04",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "cappuccino"
+    ]
+  },
+  {
+    "id": "REV-033",
+    "source": "google",
+    "rating": 5,
+    "comment": "Ho trovato i pasticcini di ottima qualità. Presentazione curata, servizio gentile e locale piacevole. Siamo passati verso le 12:29.",
+    "language": "it",
+    "published_at": "2026-04-12",
+    "period": "2026-04",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "pasticcini"
+    ]
+  },
+  {
+    "id": "REV-034",
+    "source": "google",
+    "rating": 4,
+    "comment": "I really enjoyed the pistachio brioche. Friendly staff and a very pleasant atmosphere.",
+    "language": "en",
+    "published_at": "2026-04-13",
+    "period": "2026-04",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "brioche"
+    ]
+  },
+  {
+    "id": "REV-035",
+    "source": "google",
+    "rating": 3,
+    "comment": "Prodotti di qualità e locale carino, però i prezzi mi sono sembrati leggermente alti.",
+    "language": "it",
+    "published_at": "2026-04-14",
+    "period": "2026-04",
+    "service_type": "aperitivo",
+    "expected_sentiment": "neutral",
+    "expected_topics": [
+      "product_quality",
+      "price"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-036",
+    "source": "google",
+    "rating": 4,
+    "comment": "Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio la brioche al pistacchio. Siamo passati verso le 19:50.",
+    "language": "it",
+    "published_at": "2026-04-15",
+    "period": "2026-04",
+    "service_type": "takeaway",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "brioche"
+    ]
+  },
+  {
+    "id": "REV-037",
+    "source": "google",
+    "rating": 5,
+    "comment": "Tutto molto buono, in particolare la brioche al pistacchio. Prezzi corretti per la qualità.",
+    "language": "it",
+    "published_at": "2026-04-16",
+    "period": "2026-04",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "brioche"
+    ]
+  },
+  {
+    "id": "REV-038",
+    "source": "tripadvisor",
+    "rating": 3,
+    "comment": "Me gustó la tarta de chocolate, aunque el servicio fue un poco lento.",
+    "language": "es",
+    "published_at": "2026-04-17",
+    "period": "2026-04",
+    "service_type": "breakfast",
+    "expected_sentiment": "neutral",
+    "expected_topics": [
+      "product_quality",
+      "waiting_time"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "torta"
+    ]
+  },
+  {
+    "id": "REV-039",
+    "source": "google",
+    "rating": 4,
+    "comment": "Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio il caffè. Siamo passati verso le 12:21.",
+    "language": "it",
+    "published_at": "2026-04-18",
+    "period": "2026-04",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "caffe"
+    ]
+  },
+  {
+    "id": "REV-040",
+    "source": "google",
+    "rating": 5,
+    "comment": "Tutto molto buono, in particolare il caffè. Prezzi corretti per la qualità.",
+    "language": "it",
+    "published_at": "2026-04-19",
+    "period": "2026-04",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "caffe"
+    ]
+  },
+  {
+    "id": "REV-041",
+    "source": "tripadvisor",
+    "rating": 5,
+    "comment": "Mi ha colpito soprattutto la torta al cioccolato; qualità eccellente e ambiente curato.",
+    "language": "it",
+    "published_at": "2026-04-20",
+    "period": "2026-04",
+    "service_type": "aperitivo",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "torta"
+    ]
+  },
+  {
+    "id": "REV-042",
+    "source": "google",
+    "rating": 5,
+    "comment": "Great breakfast, especially the cappuccino. Clean place and attentive service.",
+    "language": "en",
+    "published_at": "2026-04-21",
+    "period": "2026-04",
+    "service_type": "takeaway",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "cappuccino"
+    ]
+  },
+  {
+    "id": "REV-043",
+    "source": "tripadvisor",
+    "rating": 1,
+    "comment": "El pedido llegó incompleto y tardaron demasiado en corregirlo.",
+    "language": "es",
+    "published_at": "2026-04-22",
+    "period": "2026-04",
+    "service_type": "breakfast",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "order_error",
+      "waiting_time"
+    ],
+    "expected_urgency": "medium",
+    "expected_products": []
+  },
+  {
+    "id": "REV-044",
+    "source": "google",
+    "rating": 5,
+    "comment": "Ho trovato la brioche al pistacchio di ottima qualità. Presentazione curata, servizio gentile e locale piacevole.",
+    "language": "it",
+    "published_at": "2026-04-23",
+    "period": "2026-04",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "brioche"
+    ]
+  },
+  {
+    "id": "REV-045",
+    "source": "google",
+    "rating": 2,
+    "comment": "El pedido llegó incompleto y tardaron demasiado en corregirlo. Fuimos aproximadamente a las 12:13.",
+    "language": "es",
+    "published_at": "2026-04-24",
+    "period": "2026-04",
+    "service_type": "lunch",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "order_error",
+      "waiting_time"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-046",
+    "source": "google",
+    "rating": 4,
+    "comment": "Great breakfast, especially the custard croissant. Clean place and attentive service.",
+    "language": "en",
+    "published_at": "2026-04-25",
+    "period": "2026-04",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "croissant"
+    ]
+  },
+  {
+    "id": "REV-047",
+    "source": "tripadvisor",
+    "rating": 4,
+    "comment": "Tutto molto buono, in particolare i pasticcini. Prezzi corretti per la qualità.",
+    "language": "it",
+    "published_at": "2026-05-02",
+    "period": "2026-05",
+    "service_type": "aperitivo",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "pasticcini"
+    ]
+  },
+  {
+    "id": "REV-048",
+    "source": "tripadvisor",
+    "rating": 5,
+    "comment": "Tutto molto buono, in particolare il cappuccino. Prezzi corretti per la qualità. Siamo passati verso le 19:34.",
+    "language": "it",
+    "published_at": "2026-05-03",
+    "period": "2026-05",
+    "service_type": "takeaway",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "cappuccino"
+    ]
+  },
+  {
+    "id": "REV-049",
+    "source": "google",
+    "rating": 3,
+    "comment": "Nice atmosphere and good quality, but the prices felt a little high.",
+    "language": "en",
+    "published_at": "2026-05-04",
+    "period": "2026-05",
+    "service_type": "breakfast",
+    "expected_sentiment": "neutral",
+    "expected_topics": [
+      "product_quality",
+      "price"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-050",
+    "source": "google",
+    "rating": 1,
+    "comment": "Abbiamo aspettato 44 minuti per il pranzo e il piatto è arrivato quasi freddo.",
+    "language": "it",
+    "published_at": "2026-05-05",
+    "period": "2026-05",
+    "service_type": "breakfast",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "waiting_time",
+      "customer_service"
+    ],
+    "expected_urgency": "medium",
+    "expected_products": []
+  },
+  {
+    "id": "REV-051",
+    "source": "google",
+    "rating": 4,
+    "comment": "Probé los pastelitos y me encantó. El personal fue amable y el local agradable.",
+    "language": "es",
+    "published_at": "2026-05-06",
+    "period": "2026-05",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "pasticcini"
+    ]
+  },
+  {
+    "id": "REV-052",
+    "source": "google",
+    "rating": 4,
+    "comment": "Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio i pasticcini.",
+    "language": "it",
+    "published_at": "2026-05-07",
+    "period": "2026-05",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "pasticcini"
+    ]
+  },
+  {
+    "id": "REV-053",
+    "source": "google",
+    "rating": 4,
+    "comment": "Tutto molto buono, in particolare la torta al cioccolato. Prezzi corretti per la qualità. Siamo passati verso le 18:19.",
+    "language": "it",
+    "published_at": "2026-05-08",
+    "period": "2026-05",
+    "service_type": "aperitivo",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "torta"
+    ]
+  },
+  {
+    "id": "REV-054",
+    "source": "google",
+    "rating": 4,
+    "comment": "Mi ha colpito soprattutto la brioche al pistacchio; qualità eccellente e ambiente curato.",
+    "language": "it",
+    "published_at": "2026-05-09",
+    "period": "2026-05",
+    "service_type": "takeaway",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "brioche"
+    ]
+  },
+  {
+    "id": "REV-055",
+    "source": "google",
+    "rating": 5,
+    "comment": "Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio i pasticcini. Siamo passati verso le 08:33.",
+    "language": "it",
+    "published_at": "2026-05-10",
+    "period": "2026-05",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "pasticcini"
+    ]
+  },
+  {
+    "id": "REV-056",
+    "source": "google",
+    "rating": 5,
+    "comment": "Tutto molto buono, in particolare il cappuccino. Prezzi corretti per la qualità. Siamo passati verso le 08:40.",
+    "language": "it",
+    "published_at": "2026-05-11",
+    "period": "2026-05",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "cappuccino"
+    ]
+  },
+  {
+    "id": "REV-057",
+    "source": "google",
+    "rating": 5,
+    "comment": "Great breakfast, especially the coffee. Clean place and attentive service.",
+    "language": "en",
+    "published_at": "2026-05-12",
+    "period": "2026-05",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "caffe"
+    ]
+  },
+  {
+    "id": "REV-058",
+    "source": "tripadvisor",
+    "rating": 5,
+    "comment": "Colazione molto buona: ho apprezzato soprattutto il cappuccino e il personale sorridente. Tornerò sicuramente. Siamo passati verso le 12:54.",
+    "language": "it",
+    "published_at": "2026-05-13",
+    "period": "2026-05",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "cappuccino"
+    ]
+  },
+  {
+    "id": "REV-059",
+    "source": "google",
+    "rating": 4,
+    "comment": "Ho trovato la brioche al pistacchio di ottima qualità. Presentazione curata, servizio gentile e locale piacevole. Siamo passati verso le 18:11.",
+    "language": "it",
+    "published_at": "2026-05-14",
+    "period": "2026-05",
+    "service_type": "aperitivo",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "brioche"
+    ]
+  },
+  {
+    "id": "REV-060",
+    "source": "google",
+    "rating": 2,
+    "comment": "Il servizio è stato troppo lento: 49 minuti prima di ricevere l'ordine.",
+    "language": "it",
+    "published_at": "2026-05-15",
+    "period": "2026-05",
+    "service_type": "takeaway",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "order_error",
+      "waiting_time"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-061",
+    "source": "tripadvisor",
+    "rating": 3,
+    "comment": "Personale gentile, ma al momento di pagare abbiamo aspettato più del previsto.",
+    "language": "it",
+    "published_at": "2026-05-16",
+    "period": "2026-05",
+    "service_type": "breakfast",
+    "expected_sentiment": "neutral",
+    "expected_topics": [
+      "product_quality",
+      "waiting_time"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-062",
+    "source": "google",
+    "rating": 3,
+    "comment": "Personale gentile, ma al momento di pagare abbiamo aspettato più del previsto. Siamo passati verso le 08:32.",
+    "language": "it",
+    "published_at": "2026-05-17",
+    "period": "2026-05",
+    "service_type": "breakfast",
+    "expected_sentiment": "neutral",
+    "expected_topics": [
+      "product_quality",
+      "waiting_time"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-063",
+    "source": "tripadvisor",
+    "rating": 5,
+    "comment": "Ho trovato il caffè di ottima qualità. Presentazione curata, servizio gentile e locale piacevole. Siamo passati verso le 12:39.",
+    "language": "it",
+    "published_at": "2026-05-18",
+    "period": "2026-05",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "caffe"
+    ]
+  },
+  {
+    "id": "REV-064",
+    "source": "google",
+    "rating": 5,
+    "comment": "Muy buen desayuno, especialmente el capuchino. Volvería sin dudarlo.",
+    "language": "es",
+    "published_at": "2026-05-19",
+    "period": "2026-05",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "cappuccino"
+    ]
+  },
+  {
+    "id": "REV-065",
+    "source": "google",
+    "rating": 5,
+    "comment": "Colazione molto buona: ho apprezzato soprattutto il cappuccino e il personale sorridente. Tornerò sicuramente. Siamo passati verso le 18:53.",
+    "language": "it",
+    "published_at": "2026-05-20",
+    "period": "2026-05",
+    "service_type": "aperitivo",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "cappuccino"
+    ]
+  },
+  {
+    "id": "REV-066",
+    "source": "tripadvisor",
+    "rating": 2,
+    "comment": "Personale poco organizzato nell'ora di punta; lunga attesa anche per pagare.",
+    "language": "it",
+    "published_at": "2026-05-21",
+    "period": "2026-05",
+    "service_type": "takeaway",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "waiting_time",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-067",
+    "source": "google",
+    "rating": 5,
+    "comment": "Mi ha colpito soprattutto la torta al cioccolato; qualità eccellente e ambiente curato. Siamo passati verso le 08:17.",
+    "language": "it",
+    "published_at": "2026-05-22",
+    "period": "2026-05",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "torta"
+    ]
+  },
+  {
+    "id": "REV-068",
+    "source": "google",
+    "rating": 5,
+    "comment": "Tutto molto buono, in particolare il croissant alla crema. Prezzi corretti per la qualità. Siamo passati verso le 08:24.",
+    "language": "it",
+    "published_at": "2026-05-23",
+    "period": "2026-05",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "croissant"
+    ]
+  },
+  {
+    "id": "REV-069",
+    "source": "google",
+    "rating": 4,
+    "comment": "Tutto molto buono, in particolare il croissant alla crema. Prezzi corretti per la qualità. Siamo passati verso le 12:31.",
+    "language": "it",
+    "published_at": "2026-05-24",
+    "period": "2026-05",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "croissant"
+    ]
+  },
+  {
+    "id": "REV-070",
+    "source": "tripadvisor",
+    "rating": 2,
+    "comment": "La qualità del pranzo non era quella che mi aspettavo e il prezzo era alto.",
+    "language": "it",
+    "published_at": "2026-05-25",
+    "period": "2026-05",
+    "service_type": "lunch",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "waiting_time",
+      "product_quality"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-071",
+    "source": "google",
+    "rating": 5,
+    "comment": "Ho trovato il cappuccino di ottima qualità. Presentazione curata, servizio gentile e locale piacevole. Siamo passati verso le 18:45.",
+    "language": "it",
+    "published_at": "2026-05-26",
+    "period": "2026-05",
+    "service_type": "aperitivo",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "cappuccino"
+    ]
+  },
+  {
+    "id": "REV-072",
+    "source": "google",
+    "rating": 3,
+    "comment": "Buon pranzo, anche se il piatto è arrivato poco caldo. Siamo passati verso le 19:52.",
+    "language": "it",
+    "published_at": "2026-06-01",
+    "period": "2026-06",
+    "service_type": "takeaway",
+    "expected_sentiment": "neutral",
+    "expected_topics": [
+      "product_quality",
+      "waiting_time"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-073",
+    "source": "google",
+    "rating": 5,
+    "comment": "Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio la brioche al pistacchio. Siamo passati verso le 08:09.",
+    "language": "it",
+    "published_at": "2026-06-02",
+    "period": "2026-06",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "brioche"
+    ]
+  },
+  {
+    "id": "REV-074",
+    "source": "google",
+    "rating": 1,
+    "comment": "Dopo aver mangiato un dolce ho avuto una possibile reazione allergica. Non erano chiare le informazioni sugli ingredienti.",
+    "language": "it",
+    "published_at": "2026-06-03",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "food_safety",
+      "product_information"
+    ],
+    "expected_urgency": "high",
+    "expected_products": [
+      "dolce"
+    ]
+  },
+  {
+    "id": "REV-075",
+    "source": "tripadvisor",
+    "rating": 5,
+    "comment": "Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio la torta al cioccolato.",
+    "language": "it",
+    "published_at": "2026-06-04",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "torta"
+    ]
+  },
+  {
+    "id": "REV-076",
+    "source": "google",
+    "rating": 4,
+    "comment": "Mi ha colpito soprattutto il caffè; qualità eccellente e ambiente curato.",
+    "language": "it",
+    "published_at": "2026-06-05",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "caffe"
+    ]
+  },
+  {
+    "id": "REV-077",
+    "source": "google",
+    "rating": 1,
+    "comment": "Il prodotto aveva un odore insolito e sembrava non essere fresco. Ho preferito non finirlo.",
+    "language": "it",
+    "published_at": "2026-06-06",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "food_safety",
+      "product_quality"
+    ],
+    "expected_urgency": "high",
+    "expected_products": []
+  },
+  {
+    "id": "REV-078",
+    "source": "tripadvisor",
+    "rating": 5,
+    "comment": "Mi ha colpito soprattutto la torta al cioccolato; qualità eccellente e ambiente curato. Siamo passati verso le 19:44.",
+    "language": "it",
+    "published_at": "2026-06-07",
+    "period": "2026-06",
+    "service_type": "takeaway",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "torta"
+    ]
+  },
+  {
+    "id": "REV-079",
+    "source": "tripadvisor",
+    "rating": 5,
+    "comment": "Ho trovato il caffè di ottima qualità. Presentazione curata, servizio gentile e locale piacevole. Siamo passati verso le 08:51.",
+    "language": "it",
+    "published_at": "2026-06-08",
+    "period": "2026-06",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "caffe"
+    ]
+  },
+  {
+    "id": "REV-080",
+    "source": "tripadvisor",
+    "rating": 5,
+    "comment": "Mi ha colpito soprattutto la brioche al pistacchio; qualità eccellente e ambiente curato. Siamo passati verso le 08:08.",
+    "language": "it",
+    "published_at": "2026-06-09",
+    "period": "2026-06",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "brioche"
+    ]
+  },
+  {
+    "id": "REV-081",
+    "source": "google",
+    "rating": 4,
+    "comment": "Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio la brioche al pistacchio. Siamo passati verso le 12:15.",
+    "language": "it",
+    "published_at": "2026-06-10",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "brioche"
+    ]
+  },
+  {
+    "id": "REV-082",
+    "source": "google",
+    "rating": 2,
+    "comment": "Mi hanno portato un prodotto diverso da quello ordinato e la correzione ha richiesto molto tempo. Siamo passati verso le 12:22.",
+    "language": "it",
+    "published_at": "2026-06-11",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "waiting_time",
+      "product_quality"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-083",
+    "source": "google",
+    "rating": 4,
+    "comment": "Mi ha colpito soprattutto il croissant alla crema; qualità eccellente e ambiente curato. Siamo passati verso le 18:29.",
+    "language": "it",
+    "published_at": "2026-06-12",
+    "period": "2026-06",
+    "service_type": "aperitivo",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "croissant"
+    ]
+  },
+  {
+    "id": "REV-084",
+    "source": "google",
+    "rating": 2,
+    "comment": "Abbiamo aspettato 36 minuti per il pranzo e il piatto è arrivato quasi freddo.",
+    "language": "it",
+    "published_at": "2026-06-13",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "waiting_time",
+      "product_quality"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-085",
+    "source": "tripadvisor",
+    "rating": 1,
+    "comment": "Abbiamo aspettato 36 minuti per il pranzo e il piatto è arrivato quasi freddo. Siamo passati verso le 12:43.",
+    "language": "it",
+    "published_at": "2026-06-14",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "waiting_time",
+      "product_quality"
+    ],
+    "expected_urgency": "medium",
+    "expected_products": []
+  },
+  {
+    "id": "REV-086",
+    "source": "google",
+    "rating": 2,
+    "comment": "Personale poco organizzato nell'ora di punta; lunga attesa anche per pagare. Siamo passati verso le 12:50.",
+    "language": "it",
+    "published_at": "2026-06-15",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "waiting_time",
+      "product_quality"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-087",
+    "source": "tripadvisor",
+    "rating": 4,
+    "comment": "Tutto molto buono, in particolare la torta al cioccolato. Prezzi corretti per la qualità. Siamo passati verso le 12:07.",
+    "language": "it",
+    "published_at": "2026-06-16",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "torta"
+    ]
+  },
+  {
+    "id": "REV-088",
+    "source": "google",
+    "rating": 5,
+    "comment": "Colazione molto buona: ho apprezzato soprattutto il croissant alla crema e il personale sorridente. Tornerò sicuramente. Siamo passati verso le 12:14.",
+    "language": "it",
+    "published_at": "2026-06-17",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "croissant"
+    ]
+  },
+  {
+    "id": "REV-089",
+    "source": "google",
+    "rating": 2,
+    "comment": "Abbiamo aspettato 31 minuti per il pranzo e il piatto è arrivato quasi freddo.",
+    "language": "it",
+    "published_at": "2026-06-18",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "waiting_time",
+      "product_quality"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-090",
+    "source": "google",
+    "rating": 1,
+    "comment": "Mi hanno portato un prodotto diverso da quello ordinato e la correzione ha richiesto molto tempo. Siamo passati verso le 12:28.",
+    "language": "it",
+    "published_at": "2026-06-19",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "waiting_time",
+      "product_quality"
+    ],
+    "expected_urgency": "medium",
+    "expected_products": []
+  },
+  {
+    "id": "REV-091",
+    "source": "google",
+    "rating": 1,
+    "comment": "Il servizio è stato troppo lento: 32 minuti prima di ricevere l'ordine.",
+    "language": "it",
+    "published_at": "2026-06-20",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "negative",
+    "expected_topics": [
+      "order_error",
+      "waiting_time"
+    ],
+    "expected_urgency": "medium",
+    "expected_products": []
+  },
+  {
+    "id": "REV-092",
+    "source": "google",
+    "rating": 5,
+    "comment": "Ho trovato il caffè di ottima qualità. Presentazione curata, servizio gentile e locale piacevole. Siamo passati verso le 08:42.",
+    "language": "it",
+    "published_at": "2026-06-21",
+    "period": "2026-06",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "caffe"
+    ]
+  },
+  {
+    "id": "REV-093",
+    "source": "google",
+    "rating": 5,
+    "comment": "Tutto molto buono, in particolare il cappuccino. Prezzi corretti per la qualità. Siamo passati verso le 12:49.",
+    "language": "it",
+    "published_at": "2026-06-22",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "cappuccino"
+    ]
+  },
+  {
+    "id": "REV-094",
+    "source": "google",
+    "rating": 4,
+    "comment": "Una bella scoperta: ottima qualità, tavoli puliti e servizio attento. Consiglio i pasticcini. Siamo passati verso le 12:06.",
+    "language": "it",
+    "published_at": "2026-06-23",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "customer_service"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "pasticcini"
+    ]
+  },
+  {
+    "id": "REV-095",
+    "source": "google",
+    "rating": 4,
+    "comment": "Tutto molto buono, in particolare la brioche al pistacchio. Prezzi corretti per la qualità. Siamo passati verso le 18:13.",
+    "language": "it",
+    "published_at": "2026-06-24",
+    "period": "2026-06",
+    "service_type": "aperitivo",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "brioche"
+    ]
+  },
+  {
+    "id": "REV-096",
+    "source": "google",
+    "rating": 3,
+    "comment": "Nice atmosphere and good quality, but the prices felt a little high. We visited at around 19:20.",
+    "language": "en",
+    "published_at": "2026-06-25",
+    "period": "2026-06",
+    "service_type": "takeaway",
+    "expected_sentiment": "neutral",
+    "expected_topics": [
+      "product_quality",
+      "price"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  },
+  {
+    "id": "REV-097",
+    "source": "tripadvisor",
+    "rating": 3,
+    "comment": "La il caffè mi è piaciuta, però c'erano pochi tavoli disponibili.",
+    "language": "it",
+    "published_at": "2026-06-26",
+    "period": "2026-06",
+    "service_type": "breakfast",
+    "expected_sentiment": "neutral",
+    "expected_topics": [
+      "product_quality",
+      "waiting_time"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "caffe"
+    ]
+  },
+  {
+    "id": "REV-098",
+    "source": "google",
+    "rating": 5,
+    "comment": "Colazione molto buona: ho apprezzato soprattutto la torta al cioccolato e il personale sorridente. Tornerò sicuramente.",
+    "language": "it",
+    "published_at": "2026-06-27",
+    "period": "2026-06",
+    "service_type": "breakfast",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "torta"
+    ]
+  },
+  {
+    "id": "REV-099",
+    "source": "google",
+    "rating": 5,
+    "comment": "Mi ha colpito soprattutto i pasticcini; qualità eccellente e ambiente curato. Siamo passati verso le 12:41.",
+    "language": "it",
+    "published_at": "2026-06-28",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "positive",
+    "expected_topics": [
+      "product_quality",
+      "atmosphere"
+    ],
+    "expected_urgency": "low",
+    "expected_products": [
+      "pasticcini"
+    ]
+  },
+  {
+    "id": "REV-100",
+    "source": "tripadvisor",
+    "rating": 3,
+    "comment": "Buon pranzo, anche se il piatto è arrivato poco caldo. Siamo passati verso le 12:48.",
+    "language": "it",
+    "published_at": "2026-06-29",
+    "period": "2026-06",
+    "service_type": "lunch",
+    "expected_sentiment": "neutral",
+    "expected_topics": [
+      "product_quality",
+      "waiting_time"
+    ],
+    "expected_urgency": "low",
+    "expected_products": []
+  }
+]
