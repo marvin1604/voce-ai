@@ -1,8 +1,18 @@
 # Voce AI
 
-AI-assisted customer feedback dashboard for exploring reviews, recurring topics, sentiment signals and operational insights.
+**Customer Feedback Intelligence Platform**
+
+Customer feedback intelligence dashboard for sentiment, topic exploration and actionable insight workflows.
 
 Voce AI is a portfolio SaaS prototype focused on customer experience teams and small businesses that need a clearer way to understand what customers are saying across reviews and survey-style feedback.
+
+<p align="center">
+  <a href="https://voce-ai-one.vercel.app/">Live Demo</a>
+  ·
+  <a href="#run-locally">Run locally</a>
+  ·
+  <a href="https://github.com/marvin1604">Author</a>
+</p>
 
 ## Overview
 
@@ -19,6 +29,11 @@ The current application is a front-end MVP built with demo data. It includes a p
 | Overview | Topics | Imports |
 |---|---|---|
 | <img src="./public/screenshots/overview.png" alt="Overview dashboard with customer feedback metrics" /> | <img src="./public/screenshots/topics.png" alt="Topics dashboard with topic trends and evidence" /> | <img src="./public/screenshots/imports.png" alt="CSV import prototype screen" /> |
+
+## Architecture
+
+The application is organized by feature, with reusable UI components, shared layout primitives and local demo data separated from presentation logic.
+Planned backend integration will use Next.js Route Handlers, PostgreSQL and Prisma.
 
 ## Implemented
 
@@ -111,31 +126,6 @@ Create `.env.local` from `.env.example` when database work begins. Environment f
 - [ ] Replace expected demo labels with real AI analysis
 - [ ] Generate insight records from analyzed reviews
 - [ ] Deploy a production demo
-
-## Repository Metadata
-
-Suggested GitHub description:
-
-```text
-AI-assisted customer feedback dashboard for sentiment, topic exploration and actionable insight workflows.
-```
-
-Suggested topics:
-
-```text
-nextjs
-typescript
-react
-tailwindcss
-prisma
-customer-feedback
-analytics
-dashboard
-saas
-portfolio
-```
-
-Add `supabase`, `postgresql` and `artificial-intelligence` after those integrations are connected to the runtime.
 
 ## Author
 
