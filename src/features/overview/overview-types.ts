@@ -15,3 +15,12 @@ export type OverviewTopic = {
   count: number;
   negative: number;
 };
+
+export type OverviewReview = {
+  id: string;
+  source: string;
+  rating: number;
+  comment: string;
+  publishedAt: string;
+  authorName: string | null;
+};

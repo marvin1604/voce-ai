@@ -20,10 +20,10 @@ export function MetricCard({
   value: string;
   hint: string;
   icon: ReactNode;
-  change: number;
+  change?: number;
   inverse?: boolean;
 }) {
-  const positive = inverse ? change < 0 : change >= 0;
+  const positive = inverse ? (change ?? 0) < 0 : (change ?? 0) >= 0;
 
   return (
     <article className="rounded-[11px] border border-app-border bg-app-surface px-[18px] pt-[17px] pb-[15px] shadow-[0_2px_8px_rgba(24,52,72,.025)] max-[520px]:px-4 max-[520px]:py-[15px]">
@@ -39,7 +39,7 @@ export function MetricCard({
         </strong>
         <span className="text-[10px] text-[#98a3ad]">{hint}</span>
       </div>
-      <div
+      {change === undefined ? <div className="mt-[9px] text-[9px] text-[#98a3ad]">Dati reali disponibili</div> : <div
         className={`mt-[9px] flex items-center gap-[3px] text-[9px] ${
           positive ? "text-success" : "text-danger"
         }`}
@@ -53,7 +53,7 @@ export function MetricCard({
         <span className="ml-[3px] text-[#98a3ad]">
           rispetto al periodo precedente
         </span>
-      </div>
+      </div>}
     </article>
   );
 }

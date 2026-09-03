@@ -34,7 +34,11 @@ export function sentimentLabel(sentiment: string) {
     ? "Positivo"
     : sentiment === "neutral"
       ? "Neutrale"
-      : "Negativo";
+      : sentiment === "negative"
+        ? "Negativo"
+        : sentiment === "mixed"
+          ? "Misto"
+          : "In attesa";
 }
 
 export function urgencyLabel(urgency: string) {
@@ -42,7 +46,9 @@ export function urgencyLabel(urgency: string) {
     ? "Alta"
     : urgency === "medium"
       ? "Media"
-      : "Bassa";
+      : urgency === "low"
+        ? "Bassa"
+        : "In attesa";
 }
 
 export function serviceLabel(service: string) {

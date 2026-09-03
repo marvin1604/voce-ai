@@ -5,13 +5,12 @@ import {
   Star,
 } from "lucide-react";
 import { MetricCard } from "@/components/dashboard/dashboard-widgets";
-import type { Period } from "@/lib/reviews";
 import type { OverviewMetrics } from "./overview-types";
 
 type OverviewMetricsGridProps = {
   metrics: OverviewMetrics;
   reviewCount: number;
-  period: Period;
+  period: string;
   averageChange: number;
 };
 
@@ -31,25 +30,25 @@ export function OverviewMetricsGrid({
         change={averageChange}
       />
       <MetricCard
-        label="Recensioni analizzate"
+        label="Recensioni caricate"
         value={String(reviewCount)}
         hint={period === "all" ? "4 mesi" : "nel periodo"}
         icon={<MessageSquareText size={20} />}
-        change={12}
+        change={undefined}
       />
       <MetricCard
         label="Sentiment positivo"
-        value={`${metrics.positive}%`}
-        hint="delle recensioni"
+        value="—"
+        hint="in attesa IA"
         icon={<Sparkles size={20} />}
-        change={5}
+        change={undefined}
       />
       <MetricCard
         label="Richiedono attenzione"
-        value={String(metrics.urgent || metrics.negative)}
-        hint="recensioni"
+        value="—"
+        hint="in attesa IA"
         icon={<AlertTriangle size={20} />}
-        change={-18}
+        change={undefined}
         inverse
       />
     </section>

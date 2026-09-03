@@ -42,6 +42,7 @@ export function ReviewFilters({
           ["positive", "Positivo"],
           ["neutral", "Neutrale"],
           ["negative", "Negativo"],
+          ["pending", "In attesa di analisi"],
         ]}
       />
       <FilterSelect

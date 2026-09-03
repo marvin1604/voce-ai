@@ -1,19 +1,21 @@
 import { ArrowRight, Search, Star } from "lucide-react";
 import { SourceBadge } from "@/components/ui/source-badge";
 import {
-  type Review,
   sentimentLabel,
   topicLabels,
   urgencyLabel,
 } from "@/lib/reviews";
 import { sentimentClasses, urgencyClasses } from "./review-styles";
+import type { Review } from "./review-types";
 
 export function ReviewsList({
   reviews,
+  isLoading,
   onSelect,
   onReset,
 }: {
   reviews: Review[];
+  isLoading: boolean;
   onSelect: (review: Review) => void;
   onReset: () => void;
 }) {
@@ -26,9 +28,9 @@ export function ReviewsList({
             Ordinate dalla più recente
           </span>
         </div>
-        <span className="flex items-center gap-1.5 text-[9px] font-bold text-success">
-          <i className="h-[7px] w-[7px] rounded-full bg-success shadow-[0_0_0_4px_rgba(48,164,108,.1)]" />
-          Analisi completata
+        <span className="flex items-center gap-1.5 text-[9px] font-bold text-[#63798a]">
+          <i className="h-[7px] w-[7px] rounded-full bg-[#9ba8b1] shadow-[0_0_0_4px_rgba(155,168,177,.1)]" />
+          Analisi in attesa
         </span>
       </header>
       <div className="grid grid-cols-[minmax(360px,1fr)_100px_100px_90px_18px] gap-3.5 bg-[#f8fafb] px-[19px] py-2.5 text-[8px] font-bold tracking-[.05em] text-[#8d99a4] uppercase max-[1100px]:hidden">
@@ -36,10 +38,11 @@ export function ReviewsList({
         <span>Sentiment</span><span>Urgenza</span>
       </div>
       <div>
-        {reviews.map((review) => (
+        {isLoading && <div className="p-6 text-center text-[10px] text-[#8d99a4]">Caricamento recensioni reali…</div>}
+        {!isLoading && reviews.map((review) => (
           <ReviewListItem key={review.id} review={review} onSelect={onSelect} />
         ))}
-        {!reviews.length && <EmptyReviews onReset={onReset} />}
+        {!isLoading && !reviews.length && <EmptyReviews onReset={onReset} />}
       </div>
     </section>
   );
@@ -62,7 +65,7 @@ function ReviewListItem({
         <div className="min-w-0">
           <div className="flex items-center gap-2">
             <strong className="text-[10px]">
-              {review.source === "google" ? "Utente Google" : "Utente Tripadvisor"}
+              {review.authorName || (review.source === "google" ? "Utente Google" : review.source === "tripadvisor" ? "Utente Tripadvisor" : "Importazione manuale")}
             </strong>
             <span className="text-[8px] text-[#98a3ad]">
               {new Date(review.published_at).toLocaleDateString("it-IT", {

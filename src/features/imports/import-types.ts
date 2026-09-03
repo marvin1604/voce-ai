@@ -5,6 +5,27 @@ export type ImportStep =
   | "processing"
   | "complete";
 
+export type ImportProblem = {
+  row: number;
+  message: string;
+  value: string;
+};
+
+export type ImportSummary = {
+  fileName: string;
+  totalRows: number;
+  validRows: number;
+  invalidRows: number;
+  duplicateRows: number;
+  importedRows?: number;
+  problems: ImportProblem[];
+  batch?: {
+    id: string;
+    createdAt: string;
+    status: string;
+  };
+};
+
 export const importSteps = [
   ["upload", "1", "Carica file"],
   ["mapping", "2", "Collega colonne"],

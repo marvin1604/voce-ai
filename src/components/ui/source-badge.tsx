@@ -1,13 +1,12 @@
-import type { Review } from "@/lib/reviews";
-
-export function SourceBadge({ source }: { source: Review["source"] }) {
+export function SourceBadge({ source }: { source: string }) {
+  const label = source === "google" ? "Google" : source === "tripadvisor" ? "Tripadvisor" : "Manuale";
   return (
     <div
       className="grid size-[29px] shrink-0 place-items-center rounded-lg border border-app-border bg-[#f8fafb] text-[9px] font-extrabold text-brand"
-      aria-label={source === "google" ? "Google" : "Tripadvisor"}
-      title={source === "google" ? "Google" : "Tripadvisor"}
+      aria-label={label}
+      title={label}
     >
-      {source === "google" ? "G" : "TA"}
+      {source === "google" ? "G" : source === "tripadvisor" ? "TA" : "M"}
     </div>
   );
 }

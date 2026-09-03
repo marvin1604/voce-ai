@@ -11,13 +11,13 @@ import {
 import { useState } from "react";
 import { SourceBadge } from "@/components/ui/source-badge";
 import {
-  type Review,
   sentimentLabel,
   serviceLabel,
   topicLabels,
   urgencyLabel,
 } from "@/lib/reviews";
 import { analysisValueClasses } from "./review-styles";
+import type { Review } from "./review-types";
 
 type ReviewDetailProps = {
   review: Review;
@@ -25,12 +25,16 @@ type ReviewDetailProps = {
 };
 
 function getSuggestedResponse(review: Review) {
+  if (review.expected_sentiment === "pending") return "";
   return review.expected_sentiment === "negative"
     ? "Grazie per aver condiviso la tua esperienza. Ci dispiace che il servizio non abbia soddisfatto le tue aspettative. Stiamo verificando quanto segnalato per migliorare e speriamo di poterti accogliere nuovamente."
     : "Grazie per la tua recensione e per aver condiviso la tua esperienza. Siamo felici che tu abbia apprezzato la visita e speriamo di rivederti presto.";
 }
 
 function getSuggestedAction(review: Review) {
+  if (review.expected_sentiment === "pending") {
+    return "Questa recensione verrà arricchita con un suggerimento operativo quando l’analisi IA sarà disponibile.";
+  }
   if (review.expected_topics.includes("waiting_time")) {
     return "Verificare il flusso di servizio nella fascia oraria indicata e confrontarlo con le altre segnalazioni recenti.";
   }
@@ -48,6 +52,7 @@ export function ReviewDetail({ review, onClose }: ReviewDetailProps) {
     getSuggestedResponse(review),
   );
   const action = getSuggestedAction(review);
+  const hasAnalysis = review.expected_sentiment !== "pending";
 
   return (
     <div className="fixed inset-0 z-60">
@@ -80,9 +85,7 @@ export function ReviewDetail({ review, onClose }: ReviewDetailProps) {
             <SourceBadge source={review.source} />
             <div className="min-w-0 flex-1">
               <strong className="block text-[10px]">
-                {review.source === "google"
-                  ? "Utente Google"
-                  : "Utente Tripadvisor"}
+                {review.authorName || (review.source === "google" ? "Utente Google" : review.source === "tripadvisor" ? "Utente Tripadvisor" : "Importazione manuale")}
               </strong>
               <span className="mt-[3px] block text-[8px] text-[#929faa]">
                 {new Date(review.published_at).toLocaleDateString("it-IT", {
@@ -108,7 +111,7 @@ export function ReviewDetail({ review, onClose }: ReviewDetailProps) {
               Analisi Voce AI
             </strong>
             <span className="ml-auto rounded-[5px] bg-[#e7f7ef] px-[7px] py-1 text-[7px] font-bold text-[#238052]">
-              Confidenza alta
+              {hasAnalysis ? "Confidenza alta" : "In attesa"}
             </span>
           </div>
           <div className="mt-3.5 grid grid-cols-4 gap-2 max-[780px]:grid-cols-2">
@@ -150,7 +153,7 @@ export function ReviewDetail({ review, onClose }: ReviewDetailProps) {
             </div>
           </div>
 
-          <div className="mt-[15px]">
+          {hasAnalysis && <div className="mt-[15px]">
             <span className="text-[7px] font-bold tracking-[.04em] text-[#8d99a3] uppercase">
               Argomenti rilevati
             </span>
@@ -164,7 +167,7 @@ export function ReviewDetail({ review, onClose }: ReviewDetailProps) {
                 </b>
               ))}
             </div>
-          </div>
+          </div>}
 
           {!!review.expected_products.length && (
             <div className="mt-[15px]">
@@ -197,7 +200,7 @@ export function ReviewDetail({ review, onClose }: ReviewDetailProps) {
           </p>
         </section>
 
-        <section className="mb-[13px] rounded-[10px] border border-app-border bg-white p-[17px]">
+        {hasAnalysis && <section className="mb-[13px] rounded-[10px] border border-app-border bg-white p-[17px]">
           <div className="flex items-center gap-2 text-brand">
             <MessageSquareText size={17} />
             <strong className="text-[10px] text-[#334654]">
@@ -225,7 +228,7 @@ export function ReviewDetail({ review, onClose }: ReviewDetailProps) {
               <Send size={15} /> {copied ? "Copiata" : "Copia risposta"}
             </button>
           </div>
-        </section>
+        </section>}
       </aside>
     </div>
   );

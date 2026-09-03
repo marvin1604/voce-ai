@@ -15,6 +15,7 @@ export function TopicsSummary({ topics }: TopicsSummaryProps) {
         action="Tutti gli argomenti"
       />
       <div className="mt-[18px]">
+        {!topics.length && <p className="py-8 text-center text-[10px] leading-[1.6] text-[#8a97a3]">Gli argomenti verranno rilevati dopo l’analisi IA delle recensioni.</p>}
         {topics.map((topic) => {
           const negativePercent = Math.round(
             (topic.negative / topic.count) * 100,
