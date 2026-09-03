@@ -1,7 +1,7 @@
 "use client";
 
 import { FileUp } from "lucide-react";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Page, PageHeader } from "@/components/ui/page";
 import { Select } from "@/components/ui/select";
@@ -12,7 +12,7 @@ import { PriorityInsight } from "./priority-insight";
 import { RatingChart } from "./rating-chart";
 import { SentimentSummary } from "./sentiment-summary";
 import { TopicsSummary } from "./topics-summary";
-import type { MonthlyRating, OverviewReview } from "./overview-types";
+import type { MonthlyRating, OverviewMetrics, OverviewReview, OverviewSentiment, OverviewTopic } from "./overview-types";
 
 type OverviewPageProps = {
   onNavigate: (page: DashboardPage) => void;
@@ -20,42 +20,26 @@ type OverviewPageProps = {
 
 export function OverviewPage({ onNavigate }: OverviewPageProps) {
   const [period, setPeriod] = useState("all");
-  const [reviewsData, setReviewsData] = useState<OverviewReview[]>([]);
+  const [metrics, setMetrics] = useState<OverviewMetrics>({ average: 0, reviewCount: 0, analyzedCount: 0, positive: 0, negative: 0, urgent: 0 });
+  const [sentiment, setSentiment] = useState<OverviewSentiment>({ total: 0, positive: 0, neutral: 0, negative: 0, mixed: 0 });
+  const [topics, setTopics] = useState<OverviewTopic[]>([]);
+  const [attention, setAttention] = useState<OverviewReview[]>([]);
   const [monthly, setMonthly] = useState<(MonthlyRating & { key: string })[]>([]);
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch("/api/overview")
+    fetch(`/api/overview?period=${period}`)
       .then(async (response) => {
         const payload = await response.json();
         if (!response.ok) throw new Error(payload.error ?? "Impossibile caricare il riepilogo.");
-        setReviewsData(payload.reviews);
+        setMetrics(payload.metrics);
+        setSentiment(payload.sentiment);
+        setTopics(payload.topics);
+        setAttention(payload.attention);
         setMonthly(payload.monthly.map((item: { key: string; average: number }) => ({ ...item, label: new Date(`${item.key}-01`).toLocaleDateString("it-IT", { month: "short" }) })));
       })
       .catch((requestError) => setError(requestError instanceof Error ? requestError.message : "Impossibile caricare il riepilogo."));
-  }, []);
-
-  const filtered = useMemo(
-    () =>
-      period === "all"
-        ? reviewsData
-        : reviewsData.filter((review) => review.publishedAt.slice(0, 7) === period),
-    [period, reviewsData],
-  );
-
-  const metrics = useMemo(() => {
-    const average =
-      filtered.reduce((sum, review) => sum + review.rating, 0) /
-      Math.max(filtered.length, 1);
-    return {
-      average,
-      positive: 0,
-      negative: 0,
-      urgent: 0,
-    };
-  }, [filtered]);
-
-  const recentAttention = [...filtered].filter((review) => review.rating <= 2).slice(-3).reverse();
+  }, [period]);
 
   const previousAverage = monthly.at(-2)?.average ?? metrics.average;
   const currentAverage = monthly.at(-1)?.average ?? metrics.average;
@@ -90,13 +74,13 @@ export function OverviewPage({ onNavigate }: OverviewPageProps) {
 
         <OverviewMetricsGrid
           metrics={metrics}
-          reviewCount={filtered.length}
+          reviewCount={metrics.reviewCount}
           period={period}
           averageChange={percentChange(currentAverage, previousAverage)}
         />
         {error && <p className="mb-4 rounded-lg border border-[#efd9a8] bg-[#fffbf2] px-4 py-3 text-[10px] text-[#8b5d13]">{error}</p>}
 
-        <PriorityInsight />
+        <PriorityInsight analyzedCount={metrics.analyzedCount} reviewCount={metrics.reviewCount} urgent={metrics.urgent} />
 
         <section className="grid grid-cols-1 gap-[17px] xl:grid-cols-[minmax(0,1.25fr)_minmax(310px,.75fr)]">
           <RatingChart
@@ -105,10 +89,10 @@ export function OverviewPage({ onNavigate }: OverviewPageProps) {
             previousAverage={previousAverage}
           />
 
-          <SentimentSummary />
+          <SentimentSummary sentiment={sentiment} />
 
-          <TopicsSummary topics={[]} />
-          <AttentionReviews reviews={recentAttention} />
+          <TopicsSummary topics={topics} />
+          <AttentionReviews reviews={attention} />
         </section>
       </Page>
 

@@ -6,6 +6,7 @@ import {
   Send,
   Sparkles,
   Star,
+  LoaderCircle,
   X,
 } from "lucide-react";
 import { useState } from "react";
@@ -22,6 +23,7 @@ import type { Review } from "./review-types";
 type ReviewDetailProps = {
   review: Review;
   onClose: () => void;
+  onAnalyzed: () => Promise<void>;
 };
 
 function getSuggestedResponse(review: Review) {
@@ -46,8 +48,10 @@ function getSuggestedAction(review: Review) {
   return "Condividere il feedback con il team e monitorare le prossime recensioni sullo stesso argomento.";
 }
 
-export function ReviewDetail({ review, onClose }: ReviewDetailProps) {
+export function ReviewDetail({ review, onClose, onAnalyzed }: ReviewDetailProps) {
   const [copied, setCopied] = useState(false);
+  const [isAnalyzing, setIsAnalyzing] = useState(false);
+  const [analysisError, setAnalysisError] = useState("");
   const [responseText, setResponseText] = useState(() =>
     getSuggestedResponse(review),
   );
@@ -114,6 +118,8 @@ export function ReviewDetail({ review, onClose }: ReviewDetailProps) {
               {hasAnalysis ? "Confidenza alta" : "In attesa"}
             </span>
           </div>
+          {!hasAnalysis && <div className="mt-3 flex items-center justify-between gap-3 rounded-lg bg-[#f6f8fa] p-3 max-[520px]:items-start max-[520px]:flex-col"><p className="m-0 text-[9px] leading-[1.45] text-[#667887]">Esegui Gemini per rilevare sentiment, urgenza, argomenti e suggerimenti.</p><button className="flex h-[34px] shrink-0 items-center gap-1.5 rounded-[7px] border-0 bg-brand px-[11px] text-[9px] font-bold text-white disabled:cursor-not-allowed disabled:opacity-60" disabled={isAnalyzing} onClick={async () => { setIsAnalyzing(true); setAnalysisError(""); try { const response = await fetch(`/api/reviews/${review.id}/analyze`, { method: "POST" }); const payload = await response.json(); if (!response.ok) throw new Error(payload.error ?? "Impossibile completare l’analisi."); await onAnalyzed(); } catch (error) { setAnalysisError(error instanceof Error ? error.message : "Impossibile completare l’analisi."); setIsAnalyzing(false); } }}><LoaderCircle className={isAnalyzing ? "animate-spin" : "hidden"} size={14} />{isAnalyzing ? "Analisi in corso" : "Analizza con Gemini"}</button></div>}
+          {analysisError && <p className="mt-2 mb-0 text-[8px] text-danger">{analysisError}</p>}
           <div className="mt-3.5 grid grid-cols-4 gap-2 max-[780px]:grid-cols-2">
             <div className="rounded-[7px] bg-[#f6f8fa] p-2.5">
               <span className="block text-[7px] font-bold tracking-[.04em] text-[#8d99a3] uppercase">

@@ -32,21 +32,21 @@ export function OverviewMetricsGrid({
       <MetricCard
         label="Recensioni caricate"
         value={String(reviewCount)}
-        hint={period === "all" ? "4 mesi" : "nel periodo"}
+        hint={metrics.analyzedCount ? `${metrics.analyzedCount} analizzate` : period === "all" ? "4 mesi" : "nel periodo"}
         icon={<MessageSquareText size={20} />}
         change={undefined}
       />
       <MetricCard
         label="Sentiment positivo"
-        value="—"
-        hint="in attesa IA"
+        value={metrics.analyzedCount ? `${metrics.positive}%` : "—"}
+        hint={metrics.analyzedCount ? "sulle recensioni analizzate" : "in attesa IA"}
         icon={<Sparkles size={20} />}
         change={undefined}
       />
       <MetricCard
         label="Richiedono attenzione"
-        value="—"
-        hint="in attesa IA"
+        value={metrics.analyzedCount ? String(metrics.urgent) : "—"}
+        hint={metrics.analyzedCount ? "urgenza media o alta" : "in attesa IA"}
         icon={<AlertTriangle size={20} />}
         change={undefined}
         inverse

@@ -1,7 +1,7 @@
 "use client";
 
 import { FileUp } from "lucide-react";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Page, PageHeader } from "@/components/ui/page";
 import { ReviewDetail } from "./review-detail";
@@ -18,24 +18,25 @@ export function ReviewsPage() {
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState("");
 
-  useEffect(() => {
-    let active = true;
-
-    fetch("/api/reviews")
-      .then(async (response) => {
-        const payload = await response.json();
-        if (!response.ok) throw new Error(payload.error ?? "Impossibile caricare le recensioni.");
-        if (active) setReviewsData(payload.reviews);
-      })
-      .catch((requestError) => {
-        if (active) setError(requestError instanceof Error ? requestError.message : "Impossibile caricare le recensioni.");
-      })
-      .finally(() => {
-        if (active) setIsLoading(false);
-      });
-
-    return () => { active = false; };
+  const loadReviews = useCallback(async () => {
+    setIsLoading(true);
+    setError("");
+    try {
+      const response = await fetch("/api/reviews");
+      const payload = await response.json();
+      if (!response.ok) throw new Error(payload.error ?? "Impossibile caricare le recensioni.");
+      setReviewsData(payload.reviews);
+    } catch (requestError) {
+      setError(requestError instanceof Error ? requestError.message : "Impossibile caricare le recensioni.");
+    } finally {
+      setIsLoading(false);
+    }
   }, []);
+
+  useEffect(() => {
+    const timer = window.setTimeout(() => void loadReviews(), 0);
+    return () => window.clearTimeout(timer);
+  }, [loadReviews]);
 
   const reviews = useMemo(() => {
     const normalizedQuery = query.trim().toLocaleLowerCase();
@@ -103,6 +104,10 @@ export function ReviewsPage() {
         <ReviewDetail
           review={selectedReview}
           onClose={() => setSelectedReview(null)}
+          onAnalyzed={async () => {
+            setSelectedReview(null);
+            await loadReviews();
+          }}
         />
       )}
     </Page>
