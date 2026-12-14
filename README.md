@@ -1,136 +1,60 @@
 # Voce AI
 
-**Customer Feedback Intelligence Platform**
+**Customer feedback intelligence — interactive portfolio demo**
 
-Customer feedback intelligence dashboard for sentiment, topic exploration and actionable insight workflows.
+Voce AI demonstrates how a restaurant could explore customer feedback, identify recurring topics and turn individual reviews into actionable insights. The interface is in Italian and works on desktop and mobile.
 
-Voce AI is a portfolio SaaS prototype focused on customer experience teams and small businesses that need a clearer way to understand what customers are saying across reviews and survey-style feedback.
+[View the current deployed demo](https://voce-ai-one.vercel.app/) · [Implementation plan](docs/plan-demo-portafolio.md)
 
-<p align="center">
-  <a href="https://voce-ai-one.vercel.app/">Live Demo</a>
-  ·
-  <a href="#run-locally">Run locally</a>
-  ·
-  <a href="https://github.com/marvin1604">Author</a>
-</p>
+## Try the demo
 
-## Overview
+- Explore the overview, reviews, topics and sample insights for **Pasticceria Aurora**, a fictional business. Its reviews, classifications and insights are example data bundled with the application.
+- Select **Prova l’analisi**, write a review and choose one to five stars. When Gemini is configured and enabled, the application sends the text to Gemini and displays a live analysis. The result is not added to the shared sample data.
+- Public AI analysis is disabled by default; the currently deployed demo may not yet include or enable the latest local changes.
 
-Customer feedback is often scattered across review platforms, CSV exports and manual notes. Voce AI brings that feedback into a dashboard experience where users can inspect high-level metrics, drill into individual reviews, compare topics and review insight evidence.
+Do not submit personal or sensitive information. The text is sent to Google Gemini to perform the analysis.
 
-The current application is a front-end MVP built with demo data. It includes a polished dashboard flow and a drafted Prisma data model, but it does not yet connect to a production database, authentication provider or live AI pipeline.
+## Run locally
 
-<p align="center">
-  <img src="./public/screenshots/overview.png" alt="Voce AI overview dashboard" width="100%" />
-</p>
-
-## Screenshots
-
-| Overview | Topics | Imports |
-|---|---|---|
-| <img src="./public/screenshots/overview.png" alt="Overview dashboard with customer feedback metrics" /> | <img src="./public/screenshots/topics.png" alt="Topics dashboard with topic trends and evidence" /> | <img src="./public/screenshots/imports.png" alt="CSV import prototype screen" /> |
-
-## Architecture
-
-The application is organized by feature, with reusable UI components, shared layout primitives and local demo data separated from presentation logic.
-Planned backend integration will use Next.js Route Handlers, PostgreSQL and Prisma.
-
-## Implemented
-
-- Responsive dashboard shell with desktop sidebar and mobile navigation
-- Overview page with demo KPIs, sentiment distribution, topic summary and priority insight evidence
-- Reviews page with text search, source and sentiment filters, sorted review list and detail panel
-- Topics page with sortable topic summaries, trend counts and supporting review evidence
-- Insights page with demo insight cards, review actions and detail panel
-- Imports page prototype with CSV upload flow, mapping, validation, processing and completion states
-- Shared UI components for buttons, cards, selects, badges and page layout
-- Demo review dataset loaded from local JSON
-- Prisma schema draft for organizations, users, memberships, imports, reviews, analyses, topics and insights
-
-## Not Implemented Yet
-
-- Authentication and user sessions
-- Supabase project configuration or Supabase client integration
-- Prisma Client installation, migrations or runtime database access
-- Next.js Route Handlers or backend API endpoints
-- Real CSV parsing, persistence or server-side import processing
-- Live sentiment analysis, topic detection or AI-generated insights
-- Zod validation as a direct application dependency
-- Production deployment configuration
-
-## Tech Stack
-
-- **Framework:** Next.js 16, React 19, TypeScript
-- **Styling:** Tailwind CSS 4
-- **Icons:** lucide-react
-- **Data model:** Prisma schema targeting PostgreSQL
-- **Demo data:** Local JSON and CSV fixtures
-
-Planned technologies include Supabase/PostgreSQL, Prisma Client, server-side validation and AI analysis services. They are part of the roadmap, not the current runtime.
-
-## Project Structure
-
-```text
-src/
-  app/                  Next.js app entrypoints
-  components/           Shared dashboard and UI components
-  features/             Overview, reviews, topics, insights and imports screens
-  lib/                  Demo review data helpers
-  styles/               Tailwind theme tokens
-data/                   Demo reviews and expected analysis labels
-docs/                   UX and data model notes
-prisma/                 Draft database schema
-```
-
-## Run Locally
+Requirements: Node.js and npm. The interactive dashboard uses local example data and does not require a database. Gemini requires an API key to run live analysis.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open `http://localhost:3000` in your browser.
+Open `http://localhost:3000`. Add a `.env.local` file with the following to enable the live analysis locally:
 
-Useful checks:
+```env
+GEMINI_API_KEY=your_key_here
+```
+
+Never commit the key. `GEMINI_MODEL` can optionally override the default model configured in `src/lib/gemini.ts`. Prisma's configuration may also require `DATABASE_URL` during database-specific commands. The old CSV/database workflow is separate from the public demo.
+
+Run the project checks with:
 
 ```bash
 npm run lint
+npm test
 npm run build
 ```
 
-## Environment Variables
+## Production configuration
 
-The current app runs with local demo data. The only environment variable referenced in the repository is the Prisma datasource URL:
+The public demo reads the bundled dataset; it does not require PostgreSQL. To enable the analysis endpoint on a production deployment, set `GEMINI_API_KEY` and `ENABLE_PUBLIC_DEMO_ANALYSIS=true` as **server-side** environment variables. Leave the latter unset or `false` to disable public analysis. Do not prefix the API key with `NEXT_PUBLIC_`.
 
-```env
-DATABASE_URL=
-```
+Before enabling it, verify the Google project’s billing tier and quotas and review any platform protections available for the API endpoint. The app relies on Gemini's project quotas: it does **not** implement its own shared daily limit or per-visitor rate limit. A visitor can exhaust the shared quota, making analysis temporarily unavailable to others. If billing is enabled on the Google project, provider usage may incur charges. The application handles provider quota errors with a message, but cannot independently guarantee a spending cap.
 
-Create `.env.local` from `.env.example` when database work begins. Environment files are ignored by git through `.env*`.
+The legacy import, database overview, review listing and saved-review analysis endpoints are disabled in production. The legacy database workflow uses a fixed organization and is not an authenticated multi-tenant system.
 
-## Roadmap
+## Architecture and limitations
 
-- [x] Dashboard layout and navigation
-- [x] Overview dashboard with demo data
-- [x] Reviews list, filters and detail panel
-- [x] Topics summary and evidence views
-- [x] Insights UI with demo evidence
-- [x] Imports flow prototype
-- [x] Prisma data model draft
-- [x] Public screenshots captured from the real UI
-- [ ] Install and configure Prisma Client
-- [ ] Add Supabase/PostgreSQL runtime integration
-- [ ] Implement authentication and organization workspaces
-- [ ] Add backend route handlers for imports and reviews
-- [ ] Parse, validate and persist CSV uploads
-- [ ] Replace expected demo labels with real AI analysis
-- [ ] Generate insight records from analyzed reviews
-- [ ] Deploy a production demo
+- **Next.js, React and TypeScript** provide the application and server routes; **Tailwind CSS** provides styling.
+- Example reviews are bundled as JSON; dashboard figures are derived from sample data. The example insight narratives and suggested responses are illustrative, not live model outputs.
+- **Google Gemini** analyzes text submitted through the interactive form; the API key stays on the server.
+- Prisma, PostgreSQL and CSV import code remain for the previous prototype but are not required for the portfolio demo.
+- There is no authentication, external review synchronization, automatic publishing or persistent review history in the demo.
 
 ## Author
 
-**Walter Rodriguez**
-
-- [Portfolio](https://marvin1604-portafolio.netlify.app/)
-- [LinkedIn](https://www.linkedin.com/in/walter-rodriguez-sanchez/)
-- [GitHub](https://github.com/marvin1604)
+**Walter Rodriguez** · [Portfolio](https://marvin1604-portafolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/walter-rodriguez-sanchez/) · [GitHub](https://github.com/marvin1604)

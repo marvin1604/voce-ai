@@ -1,11 +1,12 @@
 import { NextResponse } from "next/server";
-import { prisma } from "@/lib/prisma";
 
 export const runtime = "nodejs";
 
 const ORGANIZATION_SLUG = "cosmo";
 
 export async function GET(request: Request) {
+  if (process.env.NODE_ENV === "production") return NextResponse.json({ error: "Endpoint non disponibile nella demo." }, { status: 403 });
+  const { prisma } = await import("@/lib/prisma");
   const organization = await prisma.organization.findUnique({ where: { slug: ORGANIZATION_SLUG }, select: { id: true } });
   if (!organization) return NextResponse.json({ error: "Organizzazione Cosmo non trovata." }, { status: 404 });
 
