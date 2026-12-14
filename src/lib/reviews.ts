@@ -7,6 +7,7 @@ export type DashboardPage =
   | "reviews"
   | "topics"
   | "insights"
+  | "try-analysis"
   | "imports";
 
 export const reviews: Review[] = reviewsData;

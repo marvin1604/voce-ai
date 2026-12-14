@@ -23,12 +23,12 @@ export function InsightsPage() {
       <PageHeader
         eyebrow="Intelligenza operativa"
         title="Insights"
-        description="Problemi, opportunità e azioni sostenute dalle recensioni."
+        description="Esempi di problemi, opportunità e possibili azioni per il team."
         actions={
           <div className="flex items-center gap-3.5 text-[9px] text-[#7d8b97]">
             <span className="flex items-center gap-1.5">
               <i className="size-[7px] rounded-full bg-brand shadow-[0_0_0_4px_var(--blue-soft)]" />
-              3 nuovi
+              {insightCards.length} esempi
             </span>
             <span className="flex items-center gap-1.5">
               {reviewed.length} revisionati
@@ -37,6 +37,7 @@ export function InsightsPage() {
         }
       />
 
+      <p className="mb-4 text-[10px] text-app-muted">Le revisioni sono temporanee e si azzerano quando lasci questa pagina.</p>
       <InsightList
         insights={insightCards}
         reviewed={reviewed}

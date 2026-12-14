@@ -1,6 +1,5 @@
 import {
   ArrowDownRight,
-  ArrowRight,
   ArrowUpRight,
   Star,
 } from "lucide-react";
@@ -39,7 +38,7 @@ export function MetricCard({
         </strong>
         <span className="text-[10px] text-[#98a3ad]">{hint}</span>
       </div>
-      {change === undefined ? <div className="mt-[9px] text-[9px] text-[#98a3ad]">Dati reali disponibili</div> : <div
+      {change === undefined ? <div className="mt-[9px] text-[9px] text-[#98a3ad]">Dati di esempio</div> : <div
         className={`mt-[9px] flex items-center gap-[3px] text-[9px] ${
           positive ? "text-success" : "text-danger"
         }`}
@@ -61,11 +60,9 @@ export function MetricCard({
 export function CardHeader({
   title,
   subtitle,
-  action,
 }: {
   title: string;
   subtitle: string;
-  action?: string;
 }) {
   return (
     <header className="flex items-start justify-between gap-3">
@@ -73,11 +70,6 @@ export function CardHeader({
         <h3 className="m-0 text-[13px] tracking-[-.015em]">{title}</h3>
         <p className="mt-1 mb-0 text-[9px] text-[#8a97a3]">{subtitle}</p>
       </div>
-      {action && (
-        <button className="flex items-center gap-1 border-0 bg-transparent text-[9px] font-bold text-brand">
-          {action} <ArrowRight size={15} />
-        </button>
-      )}
     </header>
   );
 }
@@ -212,6 +204,8 @@ export function ReviewRow({
           ? "Negativa"
           : review.expected_sentiment === "neutral"
             ? "Neutrale"
+            : review.expected_sentiment === "mixed"
+              ? "Mista"
             : "Positiva"}
       </span>
     </div>

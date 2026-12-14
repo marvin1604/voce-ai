@@ -200,6 +200,7 @@ async function getImportSummary(file: File) {
 }
 
 export async function POST(request: Request) {
+  if (process.env.NODE_ENV === "production") return NextResponse.json({ error: "Importazione non disponibile nella demo." }, { status: 403 });
   try {
     const formData = await request.formData();
     const file = formData.get("file");

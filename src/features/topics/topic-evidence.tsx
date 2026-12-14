@@ -14,7 +14,6 @@ export function TopicEvidence({ reviews }: TopicEvidenceProps) {
       />
       <div className="mt-[9px] [&_.review-copy>p]:line-clamp-2">
         {reviews
-          .filter((review) => review.expected_sentiment !== "positive")
           .slice(-4)
           .reverse()
           .map((review) => (

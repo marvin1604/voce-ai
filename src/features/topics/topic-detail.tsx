@@ -59,11 +59,11 @@ export function TopicDetail({ topic, monthly }: TopicDetailProps) {
             key={item.month}
           >
             <span
-              className={`relative block min-h-3 rounded-t-[7px] rounded-b-sm ${
+              className={`relative block rounded-t-[7px] rounded-b-sm ${
                 item.month === "2026-06" ? "bg-brand" : "bg-[#9fcce9]"
               }`}
               style={{
-                height: `${Math.max(10, (item.count / maxMonthly) * 100)}%`,
+                height: `${(item.count / maxMonthly) * 100}%`,
               }}
             >
               <b className="absolute -top-[18px] left-1/2 -translate-x-1/2 text-[8px] text-[#566774]">

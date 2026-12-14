@@ -30,7 +30,7 @@ export function ReviewsList({
         </div>
         <span className="flex items-center gap-1.5 text-[9px] font-bold text-[#63798a]">
           <i className="h-[7px] w-[7px] rounded-full bg-[#9ba8b1] shadow-[0_0_0_4px_rgba(155,168,177,.1)]" />
-          Analisi in attesa
+          Analisi di esempio
         </span>
       </header>
       <div className="grid grid-cols-[minmax(360px,1fr)_100px_100px_90px_18px] gap-3.5 bg-[#f8fafb] px-[19px] py-2.5 text-[8px] font-bold tracking-[.05em] text-[#8d99a4] uppercase max-[1100px]:hidden">
@@ -38,7 +38,7 @@ export function ReviewsList({
         <span>Sentiment</span><span>Urgenza</span>
       </div>
       <div>
-        {isLoading && <div className="p-6 text-center text-[10px] text-[#8d99a4]">Caricamento recensioni reali…</div>}
+        {isLoading && <div className="p-6 text-center text-[10px] text-[#8d99a4]">Caricamento recensioni…</div>}
         {!isLoading && reviews.map((review) => (
           <ReviewListItem key={review.id} review={review} onSelect={onSelect} />
         ))}

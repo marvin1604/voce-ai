@@ -115,7 +115,7 @@ export function ReviewDetail({ review, onClose, onAnalyzed }: ReviewDetailProps)
               Analisi Voce AI
             </strong>
             <span className="ml-auto rounded-[5px] bg-[#e7f7ef] px-[7px] py-1 text-[7px] font-bold text-[#238052]">
-              {hasAnalysis ? "Confidenza alta" : "In attesa"}
+              {hasAnalysis ? "Esempio" : "In attesa"}
             </span>
           </div>
           {!hasAnalysis && <div className="mt-3 flex items-center justify-between gap-3 rounded-lg bg-[#f6f8fa] p-3 max-[520px]:items-start max-[520px]:flex-col"><p className="m-0 text-[9px] leading-[1.45] text-[#667887]">Esegui Gemini per rilevare sentiment, urgenza, argomenti e suggerimenti.</p><button className="flex h-[34px] shrink-0 items-center gap-1.5 rounded-[7px] border-0 bg-brand px-[11px] text-[9px] font-bold text-white disabled:cursor-not-allowed disabled:opacity-60" disabled={isAnalyzing} onClick={async () => { setIsAnalyzing(true); setAnalysisError(""); try { const response = await fetch(`/api/reviews/${review.id}/analyze`, { method: "POST" }); const payload = await response.json(); if (!response.ok) throw new Error(payload.error ?? "Impossibile completare l’analisi."); await onAnalyzed(); } catch (error) { setAnalysisError(error instanceof Error ? error.message : "Impossibile completare l’analisi."); setIsAnalyzing(false); } }}><LoaderCircle className={isAnalyzing ? "animate-spin" : "hidden"} size={14} />{isAnalyzing ? "Analisi in corso" : "Analizza con Gemini"}</button></div>}

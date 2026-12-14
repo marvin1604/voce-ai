@@ -30,7 +30,7 @@ export function InsightDetail({
         <header className="flex items-start justify-between gap-5 border-b border-app-border pb-5">
           <div>
             <span className="text-[9px] font-extrabold tracking-[.08em] text-brand uppercase">
-              Analisi completa
+              Insight di esempio
             </span>
             <h2 className="mt-1.5 mb-0 text-[22px] tracking-[-.03em]">
               {insight.title}
@@ -47,10 +47,9 @@ export function InsightDetail({
         <div className="mt-[19px] flex gap-[11px] rounded-[9px] bg-[var(--blue-soft)] p-[15px] text-brand">
           <Sparkles className="shrink-0" size={19} />
           <div className="text-[#4a6578]">
-            <strong className="text-[10px]">Interpretazione Voce AI</strong>
+            <strong className="text-[10px]">Interpretazione dimostrativa</strong>
             <p className="mt-[5px] mb-0 text-[10px] leading-[1.55]">
-              {insight.description} La conclusione deriva dai pattern ripetuti
-              nelle recensioni sottostanti.
+              {insight.description} Le recensioni sottostanti sono esempi collegati allo stesso argomento.
             </p>
           </div>
         </div>

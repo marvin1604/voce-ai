@@ -11,14 +11,12 @@ type OverviewMetricsGridProps = {
   metrics: OverviewMetrics;
   reviewCount: number;
   period: string;
-  averageChange: number;
 };
 
 export function OverviewMetricsGrid({
   metrics,
   reviewCount,
   period,
-  averageChange,
 }: OverviewMetricsGridProps) {
   return (
     <section className="mb-[17px] grid grid-cols-1 gap-3.5 sm:grid-cols-2 xl:grid-cols-4">
@@ -27,7 +25,6 @@ export function OverviewMetricsGrid({
         value={metrics.average.toFixed(2)}
         hint="su 5,0"
         icon={<Star size={20} />}
-        change={averageChange}
       />
       <MetricCard
         label="Recensioni caricate"

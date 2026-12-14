@@ -5,6 +5,7 @@ import { prisma } from "@/lib/prisma";
 const ORGANIZATION_SLUG = "cosmo";
 
 export async function POST(_request: Request, { params }: { params: Promise<{ id: string }> }) {
+  if (process.env.NODE_ENV === "production") return NextResponse.json({ error: "Analisi non disponibile nella demo." }, { status: 403 });
   const { id } = await params;
   const review = await prisma.review.findFirst({
     where: { id, organization: { slug: ORGANIZATION_SLUG } },

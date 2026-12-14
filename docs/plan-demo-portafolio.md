@@ -1,0 +1,102 @@
+# Plan de implementación: Voce AI para portafolio
+
+## Objetivo
+
+Ofrecer una demo pública que permita entender el producto en segundos, explorar opiniones de un restaurante ficticio y analizar una reseña propia con Gemini, sin registro, archivos ni configuración por parte del visitante.
+
+**Estado general: fase 1 en revisión final; fase 2 en curso.** Las casillas se marcarán únicamente cuando la tarea esté implementada y verificada. El análisis del código identifica capacidades existentes, pero no certifica que el despliegue actual funcione.
+
+## Experiencia final
+
+1. El visitante abre la aplicación y encuentra datos de ejemplo claramente identificados.
+2. Explora reseñas, métricas y temas del restaurante ficticio sin depender de una base de datos configurada por él.
+3. Escribe o pega una reseña, selecciona una valoración y pulsa «Analizar».
+4. Recibe sentimiento, temas y sugerencias generadas por IA, con estados claros de carga y error.
+5. Puede probar otra reseña sin que su texto altere los datos compartidos de la demo.
+
+## Punto de partida
+
+- [x] Hay una interfaz de dashboard con vistas de reseñas, temas, insights e importación.
+- [x] Existe un conjunto local de reseñas de ejemplo.
+- [x] Hay código para importar CSV a PostgreSQL mediante Prisma, con validación y detección de duplicados.
+- [x] Existe un servicio de análisis con Gemini y una acción para analizar individualmente reseñas guardadas.
+- [ ] Verificar el funcionamiento de estas capacidades en el entorno de despliegue.
+- [ ] Actualizar el README: actualmente no refleja todo el código existente.
+
+**Limitaciones observadas:** las rutas de datos usan una organización fija (`cosmo`); Topics e Insights utilizan datos de ejemplo; el análisis existente se activa por reseña guardada. No hay un flujo público autocontenido para probar texto libre. No se ha verificado la configuración ni disponibilidad de Gemini o PostgreSQL en producción.
+
+## Fase 1 — Demo accesible y coherente
+
+**Objetivo:** que el visitante pueda explorar el producto en cuanto entra, incluso sin base de datos.
+
+- [x] Definir el recorrido inicial y una indicación visible de que el negocio y sus datos son de ejemplo.
+- [ ] Usar un conjunto de ejemplo coherente en las vistas principales y asegurar que la demo no dependa de credenciales del visitante ni de una base de datos disponible.
+- [ ] Identificar claramente las métricas e insights de ejemplo; evitar presentar datos simulados como resultados del texto ingresado por el visitante.
+- [ ] Revisar navegación, estados vacíos, idioma y visualización en móvil y escritorio.
+
+**Terminada cuando:** una persona abre la URL y puede explorar datos de ejemplo coherentes sin iniciar sesión, subir archivos ni configurar servicios.
+
+## Fase 2 — Probar una reseña con IA
+
+**Objetivo:** demostrar la capacidad principal con una interacción breve.
+
+- [ ] Añadir un punto de entrada visible para «Probar análisis» y un formulario con comentario y valoración de 1 a 5 estrellas.
+- [ ] Crear un endpoint de análisis de texto libre que reutilice el servicio Gemini existente, mantenga la clave exclusivamente en el servidor y no requiera guardar la reseña.
+- [ ] Validar en el servidor los tipos y límites de entrada; definir límites concretos de texto y frecuencia de uso.
+- [ ] Mostrar sentimiento, temas y sugerencias con estados de carga, error y opción de probar de nuevo.
+- [ ] Mantener el resultado aislado de los datos compartidos y aclarar que el texto se envía al proveedor de IA para su análisis; pedir que no se incluyan datos sensibles.
+- [ ] Comprobar respuestas vacías o malformadas, ausencia de clave y errores del proveedor sin mostrar detalles internos al visitante.
+
+**Terminada cuando:** una reseña válida produce un resultado real de Gemini y una falla o entrada inválida muestra un mensaje comprensible sin modificar la demo compartida.
+
+## Fase 3 — Protección y publicación
+
+**Objetivo:** que la demo sea razonablemente segura y estable para acceso público.
+
+- [ ] Proteger los endpoints públicos que invoquen Gemini, incluido el endpoint existente, con límites de uso aplicados en servidor y adecuados al entorno de despliegue. Un contador en memoria por instancia no es suficiente como límite fiable en un despliegue distribuido.
+- [ ] Revisar las rutas existentes de importación y análisis para evitar escrituras o consumo público no deseado; restringirlas o desactivarlas en la demo si no son necesarias.
+- [ ] Configurar límites de gasto o cuotas disponibles en el proveedor y revisar las variables de entorno sin exponer secretos.
+- [ ] Ejecutar lint y build; probar manualmente navegación, análisis exitoso, validación, límite de uso y fallo del proveedor.
+- [ ] Configurar el despliegue y verificar los recorridos sobre la URL pública, incluida una prueba real de Gemini si hay credenciales y cuota disponibles.
+
+**Terminada cuando:** la demo pública funciona de extremo a extremo y sus rutas de IA y escritura tienen controles adecuados. Si faltan credenciales o despliegue, registrar explícitamente qué queda sin verificar.
+
+## Fase 4 — Presentación para portafolio
+
+**Objetivo:** explicar el problema y mostrar el trabajo de forma honesta.
+
+- [ ] Actualizar el README con propuesta de valor, enlace a la demo, instrucciones locales, variables de entorno y límites conocidos.
+- [ ] Diferenciar qué es dato de ejemplo y qué se genera en tiempo real; describir las capacidades implementadas sin prometer integraciones inexistentes.
+- [ ] Actualizar capturas si la interfaz cambió y documentar las decisiones técnicas relevantes.
+- [ ] Realizar una última revisión del recorrido completo desde la perspectiva de una persona que visita el proyecto por primera vez.
+
+**Terminada cuando:** el repositorio y la demo explican el mismo estado del producto y permiten evaluar el proyecto sin ayuda.
+
+## Fuera del alcance de esta entrega
+
+- Conexión con Google Business Profile, Tripadvisor u otras plataformas.
+- Registro de usuarios, organizaciones reales y producto multiempresa.
+- Sincronización automática, análisis masivo, alertas y publicación de respuestas.
+- Convertir el CSV en el recorrido obligatorio o construir una plataforma de producción completa.
+
+Estas opciones quedan abiertas para una etapa posterior si el proyecto recibe interés o surge una necesidad concreta.
+
+## Orden, tiempo y seguimiento
+
+Orden recomendado: **Fase 1 → Fase 2 → Fase 3 → Fase 4**. El diseño de los controles de uso debe considerarse desde la fase 2 y quedar verificado antes de publicar.
+
+Estimación inicial: **2 a 5 días de trabajo**, sujeta a la configuración actual del despliegue, el proveedor y los ajustes que aparezcan durante la implementación. No incluye esperas por credenciales o servicios externos.
+
+Al cerrar cada fase, actualizar las casillas y registrar abajo qué se terminó, cómo se verificó y qué bloqueos siguen abiertos.
+
+### Registro de avances
+
+| Fecha | Avance | Verificación o pendiente |
+| --- | --- | --- |
+| 2026-12-14 | Plan creado a partir de la revisión del código. | Pendiente implementar y verificar las fases. |
+| 2026-12-14 | Fase 1 en curso: resumen y reseñas usan los datos locales de la demo; aviso visible de datos ficticios; importación retirada de la navegación pública. | Build y TypeScript correctos. Pendiente verificar la experiencia en navegador, incluido móvil. La importación existente queda en el código. |
+| 2026-12-14 | Ajustados indicadores, textos y controles sin función en el resumen. | Lint y build correctos; la página local responde HTTP 200. Sigue pendiente la revisión visual e interactiva en escritorio y móvil. |
+| 2026-12-14 | Revisado el overview: retirados controles sin función y sustituido el bloque repetitivo por el tema más mencionado con acceso a Argomenti. Aclarados gráfico y criterios de reseñas prioritarias. | Lint y build correctos. Pendiente comprobar visualmente e interactuar con la demo en escritorio y móvil. |
+| 2026-12-14 | Revisadas reseñas, temas e insights: corregidos estados de ejemplo, evidencias, etiquetas y aclarada la revisión temporal. | Lint y build correctos. Continúa pendiente la comprobación visual e interactiva en escritorio y móvil. |
+| 2026-12-14 | El usuario revisó los cambios y confirmó que se ven bien. Se inició la fase 2 con formulario y análisis de texto separado de la demo. | Lint y build correctos; una entrada inválida devuelve 400 y una reseña válida devolvió 200 con Gemini en desarrollo local. La prueba está deshabilitada en producción hasta contar con límites de uso compartidos; falta comprobar visualmente el recorrido y la vista móvil. |
+| 2026-12-14 | El usuario confirmó la visualización móvil del formulario. Mejorados el estado de carga y el manejo de errores; desactivadas en producción las rutas antiguas de importación y análisis. | Lint y build correctos; en una ejecución local de producción, el formulario devuelve 503 y las rutas antiguas 403. Pendiente implementar y verificar el límite compartido antes de habilitar la IA pública. |

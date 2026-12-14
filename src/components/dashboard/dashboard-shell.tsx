@@ -1,16 +1,10 @@
 "use client";
 
 import {
-  Bell,
-  CircleUserRound,
-  FileUp,
   LayoutDashboard,
   Lightbulb,
   Menu,
   MessageSquareText,
-  MoreHorizontal,
-  Search,
-  Settings,
   Sparkles,
   Tags,
   X,
@@ -23,7 +17,7 @@ const navItems = [
   { label: "Recensioni", icon: MessageSquareText, page: "reviews" as const },
   { label: "Argomenti", icon: Tags, page: "topics" as const },
   { label: "Insights", icon: Lightbulb, page: "insights" as const, badge: "3" },
-  { label: "Importazioni", icon: FileUp, page: "imports" as const },
+  { label: "Prova l’analisi", icon: Sparkles, page: "try-analysis" as const },
 ];
 
 type DashboardShellProps = {
@@ -104,10 +98,6 @@ export function DashboardShell({
         </nav>
 
         <div className="mt-auto border-t border-white/10 p-[13px]">
-          <button className="mb-1 flex w-full items-center gap-3 rounded-lg border-0 bg-transparent px-[13px] py-[11px] text-left text-[13px] text-[#bcd0df] transition-colors duration-150 hover:bg-white/10 hover:text-white">
-            <Settings size={19} />
-            <span className="flex-1">Impostazioni</span>
-          </button>
           <div className="mt-[10px] flex items-center gap-[9px] rounded-[9px] bg-white/10 px-[10px] py-3">
             <div className="grid size-8 shrink-0 place-items-center rounded-lg bg-[#d8e8f3] text-[10px] font-extrabold text-brand-dark">
               PA
@@ -120,7 +110,6 @@ export function DashboardShell({
                 Demo workspace
               </span>
             </div>
-            <MoreHorizontal size={18} />
           </div>
         </div>
       </aside>
@@ -134,29 +123,12 @@ export function DashboardShell({
       )}
 
       <main className="ml-[250px] min-h-screen max-[780px]:ml-0">
-        <header className="flex h-[76px] items-center justify-between border-b border-app-border bg-white/90 px-[34px] backdrop-blur-[10px] max-[780px]:pr-[18px] max-[780px]:pl-[70px]">
-          <div className="flex w-[min(430px,48vw)] items-center gap-[10px] text-xs text-[#8a98a6] max-[780px]:w-auto">
-            <Search size={18} />
-            <span className="max-[780px]:hidden">
-              Cerca recensioni, argomenti o insights...
-            </span>
-            <kbd className="ml-auto rounded-[5px] border border-app-border bg-[#f8fafb] px-[7px] py-1 font-sans text-[10px] text-[#7a8793] max-[780px]:hidden">
-              ⌘ K
-            </kbd>
-          </div>
-          <div className="flex items-center gap-[14px]">
-            <button
-              className="relative grid size-[38px] place-items-center rounded-[9px] border border-app-border bg-white text-[#526372]"
-              aria-label="Notifiche"
-            >
-              <Bell size={20} />
-              <i className="absolute top-[7px] right-2 size-1.5 rounded-full border border-white bg-danger" />
-            </button>
-            <div className="grid size-[38px] place-items-center rounded-[10px] bg-[#e5edf3] text-brand-dark">
-              <CircleUserRound size={22} />
-            </div>
-          </div>
+        <header className="flex h-[76px] items-center border-b border-app-border bg-white/90 px-[34px] max-[780px]:pl-[70px]">
+          <span className="text-sm font-semibold text-[#526372]">Pasticceria Aurora · Demo</span>
         </header>
+        <div className="border-b border-[#c7e1f3] bg-[#eef8ff] px-[34px] py-3 text-xs leading-relaxed text-[#285777] max-[780px]:px-[18px]" role="status">
+          <strong>Demo interattiva:</strong> Pasticceria Aurora, le recensioni e le analisi mostrate sono dati di esempio.
+        </div>
         {children}
       </main>
     </div>
